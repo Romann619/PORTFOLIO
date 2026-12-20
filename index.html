@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syncopate:wght@400;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Barlow:wght@400;500;600;700&family=Barlow+Semi+Condensed:wght@500;600&family=Archivo:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&family=Manrope:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--hd:'Plus Jakarta Sans',system-ui,sans-serif;--bd:'Plus Jakarta Sans',system-ui,sans-serif;--bg:#0a0f1e;--bg2:#10172b;--ink:#eaeef6;--mute:#9ba6bd;--acc:#6f9bff;--acc2:#a9c1ff;--on:#08101f;--line:rgba(160,185,255,.16);--card:rgba(17,24,44,.8);--hdw:800;--hdls:-.01em;--r:14px}
 html[data-design=cine]{--hd:'Syncopate',system-ui,sans-serif;--bd:'IBM Plex Sans',system-ui,sans-serif;--bg:#0c0907;--bg2:#17110c;--ink:#f2e8da;--mute:#b5a690;--acc:#ee9440;--acc2:#4fc0c9;--on:#140b02;--line:rgba(238,148,64,.2);--card:rgba(24,17,11,.78);--hdw:700;--hdls:.04em;--r:3px}
@@ -35,7 +36,6 @@ html[data-pal=ivory] .pframe{border-color:var(--acc);background:color-mix(in srg
 html[data-pal=ivory] .pf-tag{background:var(--gold);color:#1b1404}
 html[data-pal=ivory] .btn.o,html[data-pal=ivory] .mini{border-color:rgba(23,34,59,.22)}
 html[data-pal=ivory]{--ch2:var(--gold)}
-#switch{display:none!important} /* palettes kept in the code, selector hidden */
 html[data-pal=ivory] ::selection{background:color-mix(in srgb,var(--gold) 35%,transparent)}
 html[data-design=ops][data-pal=scope]{--bg:#0d1110;--bg2:#131917;--card:#131917;--ink:#e9efec;--mute:#98a6a0;--acc:#2fd18a;--acc2:#9debc4;--on:#04140c;--line:rgba(233,239,236,.12);--grid:rgba(47,209,138,.04)}
 html[data-design=ops][data-pal=graphite]{--bg:#14191f;--bg2:#1b2129;--card:#1a2028;--ink:#eceff3;--mute:#a1a9b4;--acc:#3d9bff;--acc2:#8fc8ff;--on:#ffffff;--line:rgba(236,239,243,.12);--grid:rgba(236,239,243,.03)}
@@ -126,19 +126,18 @@ header.site-hd{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var
 @media(max-width:600px){.topl .hide-s{display:none}}
 </style>
 <header class="site-hd">
-  <div class="wrap top">
-    <a class="brand" href="#welcome">Roman <span>Tachon</span></a>
-    <div class="topl"><a class="hide-s" href="docs/CV_Roman_Tachon_EN.pdf" target="_blank" rel="noopener">CV</a><a class="ppp" href="#ppp">PPP</a></div>
+  <div class="wrap hd-row">
+    <a class="brand" href="#welcome" aria-label="Roman Tachon, home"><svg class="rtm" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="rtgH" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--acc)"/><stop offset="1" style="stop-color:color-mix(in srgb,var(--acc) 62%,#000)"/></linearGradient></defs><rect x="2" y="2" width="96" height="96" rx="20" fill="url(#rtgH)"/><text x="50" y="52" text-anchor="middle" dominant-baseline="central" font-family="Outfit,system-ui,sans-serif" font-weight="700" font-size="46" letter-spacing="-1" style="fill:var(--on)">RT</text></svg><span class="bn">Roman Tachon</span></a>
+    <nav class="tabs" id="tabs" aria-label="Main sections">
+      <a href="#welcome" title="Welcome"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+      <a href="#engineering" title="Engineering course"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-5 9 5-9 5-9-5z"/><path d="M7 12v5c3 2 7 2 10 0v-5"/></svg><span>Engineering</span></a>
+      <a href="#mobility" title="International mobility"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Mobility</span></a>
+      <a href="#civic" title="Sustainability & civic engagement"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11M12 11c0-4 3-7 8-7 0 5-3 8-8 7zM12 14c0-3-2-6-7-6 0 4 2 7 7 6z"/></svg><span>Sustainability</span></a>
+      <a href="#sport" title="Sport & activities"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6c3 3 3 9.8 0 12.8M18.4 5.6c-3 3-3 9.8 0 12.8"/></svg><span>Activities</span></a>
+      <a href="#career" title="Career development"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></svg><span>Career</span></a>
+      <a href="#ppp" title="PPP"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><span>PPP</span></a>
+    </nav>
   </div>
-  <nav class="wrap tabs" id="tabs" aria-label="Main sections">
-    <a href="#welcome">Welcome</a>
-    <a href="#engineering">Engineering course</a>
-    <a href="#mobility">International mobility</a>
-    <a href="#civic">Sustainability &amp; civic engagement</a>
-    <a href="#sport">Sport &amp; activities</a>
-    <a href="#career">Career development</a>
-    <a href="#ppp">PPP</a>
-  </nav>
 </header>
 
 <style>
@@ -195,6 +194,7 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
 </style>
 <section class="view" id="welcome" aria-labelledby="h-welcome">
   <div class="wrap">
+    <section class="hero-panel">
     <div class="hero">
       <div>
         <p class="kick rv">ePortfolio · ENSEEIHT, Toulouse INP</p>
@@ -210,20 +210,21 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
           <a class="btn o" href="#ppp">My PPP →</a>
         </div>
       </div>
-      <figure class="photo portrait rv" data-key="portrait" data-label="Portrait"></figure>
+      <div class="pfw rv"><figure class="photo portrait" data-key="portrait" data-label="Portrait"></figure><a class="next-chip" href="#career"><b>Next: engineering internship, 2027</b><span>Electronics × AI and signal processing</span></a></div>
       <div class="astro rv" id="astro" aria-hidden="true"><i class="flame"></i><img src="img/astro.png" alt=""></div>
     </div>
     <dl class="glance">
       <div class="card rv"><dt>Studying</dt><dd>M1 · Electrical engineering &amp; applied maths, ENSEEIHT</dd></div>
       <div class="card rv"><dt>Aiming for</dt><dd>Engineering degree, then a master’s in actuarial science</dd></div>
       <div class="card rv"><dt>Looking for</dt><dd>Engineering internship · electronics, control, signal</dd></div>
-      <div class="card rv"><dt>Languages</dt><dd>French · English B2–C1 · Japanese (basic)</dd></div>
+      <div class="card rv"><dt>Languages</dt><dd>French · English B1–B2 · Japanese A1</dd></div>
     </dl>
+    </section>
     <div class="card rv" style="margin-top:28px">
       <h3>About me</h3>
-      <p>Hello, I'm Roman. After a technical degree in physical measurements and a preparatory class, I joined ENSEEIHT in Toulouse, where I follow a dual-discipline programme in electrical engineering and applied mathematics. Along the way I worked on a miniature rocket project and spent three months in an optical clocks laboratory at the University of Birmingham.</p>
-      <p>What I enjoy most is modelling real systems and turning measurements into decisions. My first ambition is to graduate as an engineer in electronics and control. Later, I would like to add a master’s degree in actuarial science to qualify as an actuary, a way to apply the same mathematics to risk.</p>
-      <p style="margin:0">I am also a songwriter, singer and guitarist. Trained at the conservatoire, I have played the guitar for about twelve years, performed at La Cigale in Paris, and released my own rock-pop songs in June 2026. I believe creativity and scientific rigour work best together.</p>
+      <p>Hello! My name is Roman Tachon. After a bachelor's degree in physical measurements and a preparatory class, I am now in my second year at ENSEEIHT in Toulouse, studying electrical, electronic and automatic engineering alongside applied mathematics. This field has interested me since the beginning of my higher education: I find it versatile, associated as much with satellite imaging and medical devices as with renewable energies and artistic techniques such as music, sound and lighting.</p>
+      <p>Along the way, I developed the embedded system of a miniature rocket, spent three months in an optical clocks laboratory at the University of Birmingham, coded design projects at ENSEEIHT (a Snake game in C, an electronic circuit simulator in C++) and took part in a language stay in Japan. These experiences confirmed my wish for an international career and shaped my path towards mathematics, signal processing and artificial intelligence, which is why I plan to join the IATI track. Through family conversations, I also discovered actuarial science, a field I would like to explore after my engineering degree.</p>
+      <p style="margin:0">Alongside my scientific career, I am also a songwriter and musician, and I have been playing the guitar for nearly 12 years. Trained at the conservatory, I had the opportunity to perform at La Cigale in Paris, and in June 2026 I released my first EP, <em>Chasing Happiness</em>. I like to think that creativity and scientific skills work best together, particularly by initiating new projects within ENSEEIHT.</p>
     </div>
     <div class="sec">
       <h2>Recent activities</h2>
@@ -286,7 +287,8 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .tags span{font-size:14px;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--acc) 8%,transparent)}
 .skg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.skc{display:grid;gap:14px}
+.skc{display:grid;gap:14px;align-content:start}
+.skc ul{align-items:flex-start}.skc li{align-self:flex-start}
 .skc header{display:flex;align-items:center;gap:12px}
 .skc header svg{width:40px;height:40px;padding:8px;border-radius:12px;stroke:var(--acc);fill:none;stroke-width:1.7;background:color-mix(in srgb,var(--acc) 14%,transparent)}
 .skc header b{font-family:var(--hd);font-size:19px}
@@ -308,7 +310,7 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
       <article class="card rv"><div class="logo"><svg viewBox="0 0 120 72" role="img" aria-label="French Baccalauréat"><rect x="10" y="13" width="6" height="7" rx="1.5" fill="#e8262c"/><text x="20" y="20" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="9" letter-spacing="1.2" fill="#232a4a">2022</text><text x="9" y="56" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="36" letter-spacing="-1" fill="#232a4a">BAC</text><rect x="84" y="30" width="26" height="26" rx="5" fill="#e8262c"/><path d="M89 41l8-4 8 4-8 4zM92 43v4c2 1.8 8 1.8 10 0v-4M105 41v5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></div><time>2022</time><div><h3>French Baccalauréat, highest honours · Lycée Victor Duruy, Mont-de-Marsan</h3><p>Specialisations in Mathematics and Physics-Chemistry.</p></div></article>
     </div>
     <div class="sec"><h2>Skills</h2>
-      <p class="muted" style="margin-top:-6px">Each skill with where I actually used it.</p>
+      <p class="muted" style="margin-top:-6px">My main skills, by area.</p>
       <div class="skg" id="skg"></div>
     </div>
     <div class="sec"><h2>Projects &amp; productions</h2>
@@ -353,7 +355,6 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
           <p class="where">Autumn 2026 · individual project · C++ in Code::Blocks, curves plotted in Matlab</p>
           <p><strong>Context.</strong> Compute the output voltage of four circuits (two first-order RC circuits, two second-order RLC circuits) driven by five voltage sources, by solving their differential equations numerically.</p>
           <p><strong>Method.</strong> An abstract <code>source</code> class with five daughter classes (step, single pulse, square wave, triangle, sine), and an abstract <code>circuit</code> class that holds a pointer to its source, each circuit giving its own equation <code>f</code>. The same loop then solves any combination with Euler, Heun or Runge-Kutta 4. At start-up the program asks for a mode: the values of the specification (parameterised constructors) or everything typed at the keyboard.</p>
-          <p style="margin:0"><strong>Units.</strong> Everything in ns, Ω, nF and nH, so that RC is in ns and LC in ns² with no powers of ten in the equations. This choice came from a bug: my first curves for circuit C were wrong because L was in µH.</p>
           <p style="margin:12px 0 0"><strong>Accuracy.</strong> On circuit C, Euler stays within 3·10⁻³ V of the exact solution, enough for the shape of the curves. Heun divides the error by 300 with two slopes per step, and Runge-Kutta 4 by another 20 with four.</p>
         </div>
         <div>
@@ -554,7 +555,6 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
             <div class="po-leg"><span><i class="po-ve"></i>v<sub>e</sub>(t) input</span><span><i class="po-vs"></i>v<sub>s</sub>(t) output</span><span class="muted" id="poInfo"></span></div>
           </div>
         </div>
-        <pre class="po-code" id="poCode"></pre>
         <p class="small muted sk-note" style="margin-top:12px"><strong>How it runs here.</strong> The same .cpp files were compiled unchanged to WebAssembly. Each run calls my <code>simuler()</code> function as in mode 1, so only the parameterised constructors and the values of the specification are used; the page then reads <code>resultats.txt</code> and draws the curves that <code>trace.m</code> plotted in Matlab.</p>
       </div>
       </section>
@@ -562,13 +562,14 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
         <div>
           <span class="badge" style="margin:0 0 10px">Academic project · DUT</span>
           <h3 style="font-size:22px">Miniature rocket, from design to flight preparation</h3>
-          <p class="where">Team project, about one year · supported by a CNES member and a Toulouse FabLab</p>
-          <p><strong>Context.</strong> Build a miniature rocket in three parts: mechanics and materials, on-board electronics (engine control, flight and trajectory data), and the recovery parachute.</p>
-          <p><strong>My role.</strong> With another student, I developed the embedded system and the motor control program used to steer the rocket in flight, within tight limits on tube size, motor power and supply voltage.</p>
-          <p><strong>Result.</strong> The electronics were completed, but the launch planned for July 2024 was cancelled for budget and schedule reasons.</p>
-          <p style="margin:0"><strong>What I learned.</strong> Working to technical constraints, keeping a logbook, managing a year-long project and bouncing back from failures as a team.</p>
+          <p class="where">2023 – 2024 · team project, about one year · supported by a CNES member and a Toulouse FabLab</p>
+          <p><strong>Context.</strong> A supervised project to build a miniature rocket, split into three parts: mechanics and choice of materials, on-board electronics (engine control, flight and trajectory data) and the recovery parachute.</p>
+          <p><strong>Method.</strong> In the electronics team, I developed the rocket's embedded system with another student, including the motor control program that steers the rocket in flight, while dealing with the size of the tube, the motor power and the voltage it could tolerate.</p>
+          <p><strong>Result.</strong> The embedded electronics were completed, but the launch planned for July 2024 was cancelled for financial and time reasons.</p>
+          <h3 style="margin:14px 0 6px">What I learned</h3>
+          <ul style="margin:0"><li>Adapting a design to technical constraints and standards</li><li>Applying theory to a concrete physical system</li><li>Managing a year-long project within a budget, and keeping a logbook</li><li>Working as a team and bouncing back from failures</li></ul>
         </div>
-        <figure class="photo" data-key="rocket" data-label="Rocket project" style="aspect-ratio:3/4"></figure>
+        <figure class="photo" data-key="rocket" data-label="The rocket's avionics bay: Raspberry Pi Pico, servo and 3D-printed frame" style="aspect-ratio:3/4"></figure>
       </article>
       <p class="muted" style="margin-top:14px">More school projects and productions from ENSEEIHT will be added here. <span class="todo">to add</span></p>
       <div class="docs rv" data-cat="course"></div>
@@ -587,6 +588,69 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
 .pf-bar{display:flex;align-items:center;gap:10px;margin:-16px -16px 14px;padding:8px 14px;border-bottom:1px solid var(--line);background:var(--bg2);border-radius:var(--r) var(--r) 0 0;font-family:var(--lab,monospace);font-size:13px;color:var(--mute)}
 .pf-dots{display:inline-flex;gap:5px}.pf-dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}
 .pf-dots i:first-child{background:var(--acc)}
+.plan{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:10px}
+.plan li{display:grid;gap:2px;padding-left:14px;border-left:2px solid var(--acc)}
+.plan b{font-weight:650}.plan span{color:var(--mute);font-size:14px}
+.plan.tl{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.plan.tl li{padding:12px 14px;border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:var(--r);background:var(--bg2)}
+.plan.tl li:nth-child(n+2):nth-child(-n+3){border-top-style:dashed}
+.plan time{font-family:var(--lab,monospace);font-size:12.5px;letter-spacing:.04em;color:var(--acc2);text-transform:uppercase}
+.car-h{display:flex;align-items:center;gap:10px;font-size:20px;margin:6px 0 0}
+.car-h span{font-family:var(--bd);font-size:14px;font-weight:500;color:var(--mute)}
+.car-h .ic{width:24px;height:24px;color:var(--acc)}
+.done-h{margin-top:26px;padding-top:24px;border-top:1px solid var(--line)}
+.car-sec{padding:18px;border-radius:16px;background:color-mix(in srgb,var(--acc) 4%,transparent);border:2px dashed color-mix(in srgb,var(--acc) 35%,transparent)}
+.car-sec .next-row{margin-top:14px}
+.next-int{border-style:dashed!important;box-shadow:none!important;background:color-mix(in srgb,var(--bg2) 70%,transparent)!important}
+.next-int h3{font-size:18px}
+.st-pill{display:inline-block;margin-bottom:10px;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:600;color:var(--acc);border:1px dashed var(--acc)}
+
+.next-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ppp-h{font-size:22px;margin:38px 0 4px}.ppp-sub{margin:0 0 14px;font-size:15px}
+.rm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:12px}
+@media(max-width:900px){.rm-grid{grid-template-columns:1fr}}
+.rm{display:flex;flex-direction:column;gap:10px}
+.rm-id{display:flex;gap:12px;align-items:center}.rm-id b{display:block;font-size:17px}.rm-id .todo{font-size:13px}
+.rm-av{width:52px;height:52px;flex:none;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 10%,var(--bg));color:var(--acc);border:1px solid var(--line)}
+.rm-li{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;padding:8px 12px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--acc);text-decoration:none}
+.rm-li .ic{width:18px;height:18px}.rm-li.is-empty{opacity:.8}
+.rm-lab{margin:6px 0 0;font-size:13px;font-weight:700;color:var(--ink);letter-spacing:.02em}
+.chat{display:flex;flex-direction:column;gap:6px}
+.chat p{margin:0;max-width:88%;padding:8px 12px;font-size:14px;line-height:1.45;border-radius:14px}
+.chat .me{align-self:flex-end;background:var(--acc);color:var(--on);border-bottom-right-radius:4px}
+.chat .me .todo{color:inherit;opacity:.85}
+.chat .them{align-self:flex-start;background:color-mix(in srgb,var(--ink) 7%,var(--bg2));border-bottom-left-radius:4px}
+.rm-cite{margin:auto 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mute);font-style:italic}
+.mp{display:flex;flex-direction:column;gap:4px}.mp b{font-size:17px}.mp span{color:var(--mute);font-size:14.5px}
+.mp-ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 10%,var(--bg));color:var(--acc)!important;margin-bottom:6px}
+.mp.is-empty{border-style:dashed;box-shadow:none}
+/* action plan timeline */
+.tlx{position:relative;display:grid;grid-template-columns:1fr 1fr 2.1fr 1fr 1fr;gap:14px;margin-top:22px;align-items:start}
+.tlx::before{content:"";position:absolute;left:4%;right:4%;top:26px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--acc),var(--acc) 60%,var(--gold,var(--acc2)))}
+.tx-step{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px;padding:0 4px}
+.tx-dot{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:var(--on);box-shadow:0 0 0 6px var(--bg),0 6px 16px -6px rgba(23,34,59,.5);margin-bottom:10px;position:relative;z-index:1}
+.tx-dot .ic{width:26px;height:26px}
+.tx-dot.alt{background:var(--bg2);color:var(--acc);border:2px dashed var(--acc)}
+.tx-step.now .tx-dot{background:var(--gold,var(--acc2));color:#1b1404}
+.tx-when{margin:0;font-size:14px;font-weight:600;color:var(--acc)}
+.tx-step b{font-size:15.5px;line-height:1.3}.tx-step span{font-size:13.5px;color:var(--mute);line-height:1.4}
+.tx-gap{position:relative;padding:12px 10px 14px;margin-top:-12px;border:2px dashed color-mix(in srgb,var(--acc) 45%,transparent);border-radius:18px;background:color-mix(in srgb,var(--acc) 4%,transparent)}
+.tx-gaptag{position:absolute;left:50%;top:-14px;transform:translateX(-50%);margin:0;padding:3px 12px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);font-size:13px;font-weight:600;white-space:nowrap;color:var(--ink)}
+.tx-gaprow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.tx-orw{display:inline-block;margin:2px 0;padding:0 8px;border-radius:999px;background:color-mix(in srgb,var(--ink) 8%,transparent);font-size:12px!important;font-weight:700;color:var(--ink)!important;text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:900px){
+ .tlx{grid-template-columns:1fr;gap:18px;padding-left:6px}
+ .tlx::before{left:32px;right:auto;top:10px;bottom:10px;width:3px;height:auto;background:linear-gradient(180deg,var(--acc),var(--acc) 60%,var(--gold,var(--acc2)))}
+ .tx-step{display:grid;grid-template-columns:54px 1fr;column-gap:14px;text-align:left;align-items:start}
+ .tx-step>.tx-dot{grid-row:1/span 4;margin:0}
+ .tx-step>*:not(.tx-dot){grid-column:2}
+ .tx-gap{margin:8px 0 0 70px;padding:20px 12px 12px}
+ .tx-gaptag{left:14px;transform:none}
+ .tx-gaprow{grid-template-columns:1fr}
+ .tx-orw{justify-self:start}
+ .tx-gap .tx-step{grid-template-columns:44px 1fr}.tx-gap .tx-dot{width:44px;height:44px}
+}
 .pobox{margin-top:12px;padding:16px}
 .po-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .po-seg{display:inline-flex;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
@@ -637,24 +701,62 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
 </style>
 <section class="view" id="mobility" aria-labelledby="h-mob">
   <div class="wrap">
-    <div class="vh"><span class="kick">International mobility</span><h2 id="h-mob">Learning abroad, in English and beyond</h2><p>A research internship in the UK, a language stay in Japan, and a mobility project in Barcelona.</p></div>
+    <div class="vh"><span class="kick">International mobility</span><h2 id="h-mob">Learning abroad, in English and beyond</h2><p>A research internship in the UK, a language stay in Japan, and a semester exchange planned in Barcelona (ETSETB) or Turin.</p></div>
     <article class="card feat rv" id="act-bham">
       <div>
         <span class="badge" style="margin:0 0 10px">Key experience</span>
         <h3 style="font-size:24px">Three months in Birmingham, UK</h3>
         <p class="where">April – June 2024 · living and working in English</p>
-        <p>I chose to do my final DUT internship abroad, to discover a new culture and a new way of working. For three months I lived in Birmingham and worked in an international research team.</p>
-        <ul><li>Daily life and work entirely in English</li><li>Colleagues from many countries and backgrounds, sharing the same scientific goals</li><li>English culture through its history, music, art and universities</li></ul>
-        <p style="margin:12px 0 0"><strong>What it changed.</strong> Confidence in English, the ability to adapt quickly, and the wish to keep an international dimension in my career.</p>
+        <p>Curious to discover a different culture and way of working, I seized the chance to do my final bachelor's internship abroad, in the Alkaline team (optical clocks) at the University of Birmingham.</p>
+        <p><strong>Two goals, technical and human.</strong> On the technical side, I calibrated laser beams to a very precise frequency for their phase noise cancellation system. On the human side, I worked every day in English, wrote reports and presented my results orally.</p>
+        <ul><li>Colleagues from many countries and backgrounds, sharing the same scientific goals</li><li>English culture through its history, music, art and universities</li></ul>
+        <p style="margin:12px 0 0"><strong>What it changed.</strong> More confidence in English and in public speaking, a real ability to adapt, and a first taste of the job of an international engineer.</p>
         <p style="margin:14px 0 0"><a class="btn o" href="#career" data-sub="exp" data-anchor="job-bham">The internship itself, in Career development →</a></p>
       </div>
-      <figure class="photo" data-key="birmingham" data-label="Birmingham" style="aspect-ratio:3/4"></figure>
+      <figure class="photo" data-key="birmingham" data-label="Measurement bench of the 1397 nm phase noise cancellation prototype, University of Birmingham" style="aspect-ratio:4/3;align-self:start"></figure>
     </article>
     <div class="grid" style="margin-top:16px">
       <article class="card rv" id="act-japan"><figure class="photo" data-key="japan" data-label="Japan" style="margin:-8px -8px 14px"></figure><h3>Language stay · Japan</h3><p class="where">July 2026</p><p style="margin:0">A language stay to learn Japanese and immerse myself in a very different culture: daily life, codes and ways of working. It taught me to adapt quickly and step out of my comfort zone.</p></article>
-      <article class="card rv"><figure class="photo" data-key="barcelona" data-label="Barcelona" style="margin:-8px -8px 14px"></figure><h3>Universitat de Barcelona · planned</h3><p class="where">S9 mobility project</p><p style="margin:0">A study period abroad to meet the 17-week mobility requirement, improve my Spanish and broaden my engineering and mathematics courses. Dates <span class="todo">to confirm</span></p></article>
+      <article class="card rv"><figure class="photo" data-key="barcelona" data-label="Barcelona's Gothic Quarter and cathedral, next to Turin with the Mole Antonelliana and the Alps" style="margin:-8px -8px 4px"></figure><p class="credit" style="margin:0 0 10px">Photos: Abdiel Mejia (Barcelona), Esteban Trivelli (Turin) / Unsplash</p><h3>Barcelona or Turin · planned</h3><p class="where">Semester exchange · ETSETB, UPC (Barcelona) or Politecnico di Torino</p><p style="margin:0">A study semester abroad to meet the 17-week mobility requirement and practise another language. My first choice is the <strong>Barcelona School of Telecommunications Engineering (ETSETB)</strong>, whose Master’s in Electronic Engineering is taught in English and matches my track.</p>
+          <p class="sj-h" style="margin:12px 0 6px">Courses that fit (MEE core areas, to confirm in my learning agreement)</p>
+          <ul class="ue-list"><li>Electron devices</li><li>Power circuits and control</li><li>Instrumentation and sensors</li><li>Embedded systems</li><li>Analog and digital microelectronic (VLSI) design</li><li>Innovation management</li></ul>
+          <p class="muted small" style="margin:8px 0 0">Elective tracks include embedded systems, power electronics, microelectronic design and biomedical engineering &amp; sensors. Exchange dates <span class="todo">to confirm</span></p></article>
     </div>
-    <div class="card rv" style="margin-top:16px"><h3>Languages</h3><p style="margin:0">French: native · English: proficient (B2–C1) · Japanese (LV2): basic, with a presentation in Japanese in the documents below. English certificate <span class="todo">to add</span></p></div>
+    <style>
+.langs{margin-top:16px}
+.langs>h3{margin:0 0 12px}
+.lang-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.lang-row{grid-template-columns:1fr}}
+.lang{display:flex;flex-direction:column;gap:8px}
+.lang .lg-top{display:flex;align-items:center;gap:12px}
+.lang .lg-code{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-family:'Outfit',system-ui,sans-serif;font-weight:700;font-size:17px;letter-spacing:.02em;color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent);border:1px solid color-mix(in srgb,var(--acc) 35%,transparent)}
+.lang b{font-size:17px;display:block}
+.lang .lg-lvl{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12.5px;color:var(--acc2)}
+.lang .lg-bar{display:flex;gap:4px}
+.lang .lg-bar i{flex:1;height:5px;border-radius:3px;background:color-mix(in srgb,var(--ink) 12%,transparent)}
+.lang .lg-bar i.on{background:var(--acc)}
+.lang p{margin:0;font-size:14.5px;color:var(--mute)}
+</style>
+<div class="langs rv"><h3>Languages</h3>
+<div class="lang-row">
+<div class="card lang"><div class="lg-top"><span class="lg-code" aria-hidden="true">FR</span><div><b>French</b><span class="lg-lvl">Mother tongue</span></div></div><p>Mother tongue.</p></div>
+<div class="card lang"><div class="lg-top"><span class="lg-code" aria-hidden="true">EN</span><div><b>English</b><span class="lg-lvl">Advanced · B1–B2</span></div></div><p>Three months living and working in English in Birmingham. Certificate <span class="todo">to add</span></p></div>
+<div class="card lang"><div class="lg-top"><span class="lg-code" aria-hidden="true">日本</span><div><b>Japanese</b><span class="lg-lvl">Basic · A1</span></div></div><p>Language stay in Japan (July 2026).</p></div>
+</div></div>
+    <style>
+    .gal figure.w{width:min(420px,85vw)}.gal figure.w img{aspect-ratio:4/3;height:100%;object-fit:cover}
+    .album h3{margin:26px 0 10px}.album h3:first-of-type{margin-top:6px}
+    </style>
+    <div class="sec album">
+      <h2>Photo album</h2>
+      <h3>Japan · July 2026</h3>
+      <div class="gal" id="galJapan" tabindex="0" aria-label="Japan photos">
+        <figure><img src="img/jp-ginza.jpg" alt="Ginza crossing at night with large illuminated screens" loading="lazy"><figcaption>Ginza, Tokyo, at night</figcaption></figure>
+        <figure><img src="img/jp-osaka-dotonbori.jpg" alt="Dotonbori canal in Osaka at night, with neon signs and lanterns" loading="lazy"><figcaption>Dōtonbori, Osaka</figcaption></figure>
+        <figure><img src="img/jp-kyoto-shrine.jpg" alt="Stone torii gate and bridge leading to a small shrine on a pond, Kyoto" loading="lazy"><figcaption>A Benzaiten shrine on a pond, Kyoto</figcaption></figure>
+      </div>
+      <div class="galnav"><button class="mini" data-gal="galJapan" data-d="-1" aria-label="Previous photo">←</button><button class="mini" data-gal="galJapan" data-d="1" aria-label="Next photo">→</button></div>
+    </div>
     <div class="sec">
       <h2>Where I've been</h2>
       <div class="card worldmap rv">
@@ -747,8 +849,8 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
       <div>
         <span class="badge" style="margin:0 0 10px">Released 26 June 2026</span>
         <h3 style="font-size:24px">Chasing Happiness · my six-track rock-pop EP</h3>
-        <p>As a songwriter, singer and guitarist, I wrote six songs about young students trying to find their path, each with a short music video. Five years of work, recorded at the Quicksilver studio in Saint-Jean-de-Luz.</p>
-        <p><strong>Creative work and management.</strong> I led the studio sessions: directing the band, managing guitar and drum parts, and searching for a distinctive sound with the sound engineer.</p>
+        <p><strong>The story of an ambitious project.</strong> As a songwriter, singer and guitarist, I wrote six rock-pop songs that tell a life journey: a search for oneself and for happiness. Five years of work, recorded at the Quicksilver studio in Saint-Jean-de-Luz. A project that represents me well: independent, creative, hardworking and passionate.</p>
+        <p><strong>Creative work and artistic direction.</strong> I played all the instruments myself and carried the artistic vision of the project from start to finish. In the studio, I worked closely with the sound engineer to find a unique, authentic sound and deliver a high-quality, finished product.</p>
         <p><strong>Mastering.</strong> The EP was mastered in England by Mike Marsh, whose credits include Nine Inch Nails and The Darkness.</p>
         <p><strong>Release.</strong> I then handled communication, artistic direction and visual identity, and distribution on streaming platforms.</p>
         <div class="cta" style="margin:6px 0 12px"><a class="btn" href="https://distrokid.com/hyperfollow/romannamor/chasing-happiness/" target="_blank" rel="noopener">Listen to Chasing Happiness ↗</a></div>
@@ -771,9 +873,9 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
       <div class="galnav"><button class="mini" id="gprev" aria-label="Previous photo">←</button><button class="mini" id="gnext" aria-label="Next photo">→</button></div>
     </div>
     <div class="grid" style="margin-top:16px">
-      <div class="card rv"><figure class="photo" data-key="surf" data-label="Illustration: the astronaut surfing a space wave" style="margin:-8px -8px 14px"></figure><h3>Surfing</h3><p style="margin:0">Coming from south-west France, I have surfed for five years. I love the connection with nature, and the way it makes you face yourself.</p></div>
-      <div class="card rv"><figure class="photo" data-key="tennis" data-label="Illustration: the astronaut playing tennis in space" style="margin:-8px -8px 14px"></figure><h3>Tennis</h3><p style="margin:0">I play tennis at the TOEC tennis club in Toulouse: a sport of focus, patience and quick decisions.</p></div>
-      <div class="card rv"><figure class="photo" data-key="clip" data-label="Illustration: the astronaut next to the Moon from Méliès’ A Trip to the Moon" style="margin:-8px -8px 14px"></figure><h3>Art &amp; cinema</h3><p style="margin:0">A long-standing interest in films and visual arts, which fed the artistic direction of my music videos. <span class="muted small">Illustration: a nod to Georges Méliès, <i>A Trip to the Moon</i> (1902).</span></p></div>
+      <div class="card rv"><figure class="photo" data-key="surf" data-label="La Grande Plage in Biarritz, with surfers in the waves" style="margin:-8px -8px 14px"></figure><h3>Surfing</h3><p style="margin:0">Coming from south-west France, I have surfed for five years. I love the connection with nature, and the way it makes you face yourself.</p></div>
+      <div class="card rv"><figure class="photo" data-key="tennis" data-label="A tennis player serving on a clay court, seen from above" style="margin:-8px -8px 4px"></figure><p class="credit" style="margin:0 0 10px">Photo: Moises Alex / Unsplash</p><h3>Tennis</h3><p style="margin:0">I play tennis at the TOEC tennis club in Toulouse: a sport of focus, patience and quick decisions.</p></div>
+      <div class="card rv"><figure class="photo" data-key="clip" data-label="A projector beam above the seats of a dark cinema" style="margin:-8px -8px 4px"></figure><p class="credit" style="margin:0 0 10px">Photo: Rafi Mohammed / Unsplash</p><h3>Art &amp; cinema</h3><p style="margin:0">A long-standing interest in films and visual arts, which fed the artistic direction of my music videos.</p></div>
     </div>
     <div class="docs rv" data-cat="sport" style="margin-top:22px"></div>
   </div>
@@ -795,15 +897,64 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
     </div>
     <div class="sp" data-g="car" data-s="exp" role="tabpanel">
       <div class="grid">
-        <article class="card rv" id="job-bham" style="grid-column:1/-1"><span class="badge" style="margin:0 0 10px">Internship</span><h3 style="font-size:22px">Technical internship · University of Birmingham, UK</h3><p class="where">April – June 2024 · Alkaline team (optical clocks) · final DUT internship</p>
+        <div class="car-sec" style="grid-column:1/-1"><h3 class="car-h plan-h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Coming next <span>planned, not done yet</span></h3>
+        <ol class="cn-flow">
+          <li class="cn-step"><div class="cn-img"><img class="cn-ill" src="img/cn-chip.svg" alt=""><span class="cn-cap">Electronics × AI</span></div><div class="cn-body"><span class="st-pill">April – June 2027 · end of S8</span><h3>Engineering internship · 3 months</h3><p class="where">AI for signal &amp; image processing · medical imaging</p>
+            <p>In S8 I plan to join the <strong>IATI track</strong> (Artificial Intelligence and Information Processing): advanced signal methods, image processing, deep learning, digital systems architecture. I am looking for an internship in the same direction: embedded signal or image processing, AI on electronic hardware, smart sensors. Medical imaging is my main target: AI applied to MRI, ultrasound or CT images, biomedical signals and connected health devices. It is a direct application of the IATI track, which includes a course in computational medical imaging in S9.</p><div class="cn-offers"><b>Examples of matching offers</b>
+              <a class="offer" href="https://jobs.siemens.com/fr_FR/externaljobs/JobDetail/526130" target="_blank" rel="noopener"><img class="ofl" src="img/logo-siemens.png" alt="Siemens"><span>Siemens Digital Industries Software · Toulouse</span>Agentic AI &amp; virtual validation for automotive electronics</a>
+              <a class="offer" href="https://careers.thalesgroup.com/fr/fr/job/TGPTGWGLOBALR0344353EXTERNALFRFR/STAGE-Ing%C3%A9nieur-IA-pour-la-V%C3%A9rification-de-Logiciels-Critiques-F-H" target="_blank" rel="noopener"><img class="ofl" src="img/logo-thales.png" alt="Thales"><span>Thales · Toulouse</span>AI engineer for critical software verification</a>
+              <a class="offer" href="https://fr.indeed.com/q-traitement-d'images-m%C3%A9dicale-emplois.html" target="_blank" rel="noopener"><img class="ofl" src="img/logo-irit.png" alt="IRIT" style="background:#fff"><span>IRIT · Toulouse INP-ENSEEIHT</span>AI &amp; deep learning for medical image segmentation</a></div></div></li>
+          <li class="cn-arrow" aria-hidden="true"></li>
+          <li class="cn-step"><div class="cn-img"><img class="cn-ill" src="img/cn-gauss.svg" alt=""><span class="cn-cap">Actuarial science</span></div><div class="cn-body"><span class="st-pill">Gap year · 6 months</span><h3>Actuarial internship</h3><p class="where">Swiss Life, Paris</p><p>A first experience in my second path, before a master’s in actuarial science.</p></div></li>
+          <li class="cn-arrow" aria-hidden="true"></li>
+          <li class="cn-step cn-split" aria-label="Gap year, 4 months: one of two options">
+            <div class="cn-half cn-top"><div class="cn-img"><img class="cn-ill" src="img/cn-globe.svg" alt=""><span class="cn-cap">Working Holiday · Australia</span></div><div class="cn-body"><span class="st-pill">Gap year · 4 months · option A</span><h3>Working Holiday · Australia</h3><p>Complete my mobility abroad and gain international experience.</p></div></div>
+            <span class="cn-or" aria-hidden="true">or</span>
+            <div class="cn-half cn-bot"><div class="cn-body"><span class="st-pill">Gap year · 4 months · option B</span><h3>Engineering internship</h3><p class="where">Deep learning · Computer vision · Medical image analysis</p><p>Gain another concrete professional experience, as a deep learning or signal &amp; image processing engineering intern.</p></div><div class="cn-img"><img class="cn-ill" src="img/cn-radar.svg" alt=""><span class="cn-cap">Signal &amp; image processing · embedded AI</span></div></div>
+          </li>
+        </ol></div>
+        <h3 class="car-h done-h" style="grid-column:1/-1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Experience <span>completed</span></h3>
+        <article class="card rv key-exp" id="job-bham" style="grid-column:1/-1"><span class="badge" style="margin:0 0 10px">Key experience · internship</span><h3 style="font-size:22px">Technical internship · University of Birmingham, UK</h3><p class="where">April – June 2024 · Alkaline team (optical clocks) · final DUT internship</p>
+          <p class="sup-line"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Supervised by <strong>Dr Jithin Kannanthara</strong></p>
           <p>The Alkaline team is one of the most advanced groups in optical clocks, with the work split across several specialised units.</p>
+          <aside class="team-box">
+            <div class="tb-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/></svg></div>
+            <div><p class="tb-h">The host team · Alkaline Team, University of Birmingham</p>
+            <ul class="tb-facts">
+              <li>Formerly the <em>Strontium Clock Team</em>, School of Physics and Astronomy</li>
+              <li>Part of the UK National Quantum Technology Hub in Sensors and Timing</li>
+              <li>Research on strontium optical lattice clocks, space optical clocks and quantum-enabled radar</li>
+              <li>Built a transportable optical clock package of about 120 litres and under 75 kg (<em>Quantum Science and Technology</em>, 2022)</li>
+            </ul>
+            <a class="tb-link" href="https://www.strontium-birmingham.org/current-team" target="_blank" rel="noopener">Meet the team on strontium-birmingham.org ↗</a></div>
+          </aside>
           <p><strong>My mission:</strong> contribute to a phase noise cancellation system by calibrating laser beams to a very precise frequency, to optimise the team’s setup.</p>
           <ul class="star"><li>Modelled physical systems</li><li>Processed and analysed complex experimental data</li><li>Automated measurement systems</li><li>Wrote reports and presented my results orally, in English</li></ul>
-          <p style="margin:10px 0 0"><strong>Skills gained:</strong> experimental rigour, data processing, scientific communication in English. <a href="#mobility" data-anchor="act-bham">The international side →</a></p></article>
-        <article class="card rv"><h3>Waiter</h3><p class="where">Château de Brindos, Biarritz · seasonal</p><ul class="star"><li>Service in a high-end hotel restaurant</li><li>Demanding clientele, precision and presentation</li></ul></article>
-        <article class="card rv"><h3>Cook &amp; waiter</h3><p class="where">AVE Carlo, Labenne · seasonal</p><ul class="star"><li>Versatile between kitchen and dining room</li><li>Fast pace during peak season, teamwork</li></ul></article>
+          <p style="margin:10px 0 0"><strong>Skills gained:</strong> experimental rigour, data processing, scientific communication in English. <a href="#mobility" data-anchor="act-bham">The international side →</a></p>
+          <p style="margin:14px 0 0"><a class="btn" href="./docs/Rapport_stage_Birmingham_2024.pdf" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Read my internship report (PDF, 37 pages)</a></p>
+          <p class="rm-lab" style="margin-top:18px">In the lab</p>
+          <div class="gal" id="galLab" tabindex="0" aria-label="Lab photos from the Birmingham internship" style="margin-top:8px">
+            <figure class="w"><img src="img/bham-lab-prototype.jpg" alt="Open rack box of the 1397 nm phase noise cancellation prototype, with fibres and photodiodes" loading="lazy"><figcaption>Inside the 1397 nm phase noise cancellation prototype</figcaption></figure>
+            <figure><img src="img/bham-redpitaya.jpg" alt="Red Pitaya STEMlab 125-14 board with heatsink and connectors" loading="lazy"><figcaption>A Red Pitaya STEMlab 125-14 board</figcaption></figure>
+          </div>
+          <div class="galnav"><button class="mini" data-gal="galLab" data-d="-1" aria-label="Previous photo">←</button><button class="mini" data-gal="galLab" data-d="1" aria-label="Next photo">→</button></div></article>
+        <style>
+        .cn-img img.cn-ill{height:60px;width:auto;display:block}
+        .cn-offers .offer{display:grid!important;grid-template-columns:34px minmax(0,1fr);column-gap:10px;align-items:center}
+        .cn-offers .offer .ofl{grid-row:1/3;width:34px;height:34px;border-radius:7px;object-fit:cover;box-shadow:0 0 0 1px var(--line)}
+        .sj-row{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+        @media(max-width:700px){.sj-row{grid-template-columns:1fr}}
+        .sj-card{display:flex;gap:14px;align-items:flex-start}
+        .sj-card .sj-ic{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 10%,var(--bg));color:var(--acc)}
+        .sj-card h3{margin:2px 0 2px;font-size:18px}.sj-card .where{margin:0 0 6px}
+        .sj-card p{margin:0;font-size:14.5px;color:var(--mute)}
+        </style>
+        <h3 class="car-h" style="grid-column:1/-1;margin-top:8px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16M6 11c0-3.3 2.7-6 6-6s6 2.7 6 6M12 5V3M5 15h14l-1 5H6z"/></svg>Seasonal jobs <span>summers 2022, 2023 and 2026</span></h3>
+        <div class="sj-row">
+          <article class="card rv sj-card"><span class="sj-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16M6 11c0-3.3 2.7-6 6-6s6 2.7 6 6M12 5V3M5 15h14l-1 5H6z"/></svg></span><div><span class="st-pill" style="margin-bottom:6px">Seasonal job</span><h3>Waiter</h3><p class="where">Château de Brindos, Biarritz</p><p>Table service in a luxury hotel restaurant: high standards, attention to detail and an international clientele.</p></div></article>
+          <article class="card rv sj-card"><span class="sj-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14h12l-1 6H7zM8 14c-2.5 0-4-1.8-4-4a4 4 0 0 1 5-3.9A4 4 0 0 1 16 6a4 4 0 0 1 4 4c0 2.2-1.5 4-4 4"/></svg></span><div><span class="st-pill" style="margin-bottom:6px">Seasonal job</span><h3>Cook &amp; waiter</h3><p class="where">AVE Carlo, Labenne</p><p>Both in the kitchen and on the floor during the summer rush: speed, teamwork and staying calm under pressure.</p></div></article>
+        </div>
       </div>
-      <p class="muted small" style="margin-top:14px">Seasonal catering jobs: summers 2022, 2023 and 2026. Exact dates per employer <span class="todo">to add</span></p>
       <div class="docs rv" data-cat="exp" style="margin-top:12px"></div>
     </div>
     <div class="sp" data-g="car" data-s="cv" role="tabpanel">
@@ -843,12 +994,145 @@ html[data-design=happy] .uvp{border-left-color:transparent;border-image:linear-g
   <div class="wrap">
     <div class="vh"><span class="kick">PPP · Personal and professional project</span><h2 id="h-ppp">My personal and professional project</h2><p>In progress for the January 2027 jury. Each part below will be filled in step by step.</p></div>
     <div class="grid">
-      <div class="card rv"><h3>My project</h3><p class="muted" style="margin:0">To be written.</p></div>
-      <div class="card rv"><h3>3 role models</h3><p class="muted" style="margin:0">Interviews in progress.</p></div>
-      <div class="card rv"><h3>3 mobility projects</h3><p class="muted" style="margin:0">To be written.</p></div>
-      <div class="card rv"><h3>Action plan</h3><p class="muted" style="margin:0">To be written.</p></div>
+      <div class="card rv" style="grid-column:1/-1"><h3>My project</h3>
+        <p class="mp-def">“Behind every insurance price, there is a model and a person. I want to build the first to better protect the second.”</p>
+        <p class="muted small" style="margin:0 0 18px">My project in one sentence [1]</p>
+        <div class="plans">
+          <div class="card plan target"><div class="pl-top"><span class="pl-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="M4 19c3 0 4-13 8-13s5 13 8 13"/></svg></span><span class="pl-tag main">Main path</span></div><h4>Actuary · AI &amp; data</h4><p>Building pricing and risk models with machine learning in an insurance company, after a master’s in actuarial science at ISFA.</p><dl><dt>Role model</dt><dd>Benoît Lefebvre, AI Actuary at AXA France, ENSEEIHT graduate</dd></dl></div>
+          <div class="card plan"><div class="pl-top"><span class="pl-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></span><span class="pl-tag">Second path</span></div><h4>Signal processing engineer · aerospace &amp; defence</h4><p>Radar, sensors and embedded AI, in line with my rocket project and my lab work in Birmingham: Thales, Siemens or Airbus.</p><dl><dt>Role model</dt><dd>Role model 2 <span class="todo">to find</span></dd></dl></div>
+          <div class="card plan"><div class="pl-top"><span class="pl-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-5 3 10 2-5h7"/></svg></span><span class="pl-tag">Open door</span></div><h4>AI engineer · medical image analysis</h4><p>Designing and validating deep learning models that segment and analyse MRI, CT or ultrasound images, in a medtech company or a research lab.</p><dl><dt>Role model</dt><dd>Role model 3 <span class="todo">to find</span></dd></dl></div>
+        </div>
+      </div>
+      <div class="card rv" style="grid-column:1/-1"><h3>Main path · my road to becoming an AI actuary</h3>
+        <p>An AI actuary builds pricing, reserving and risk models, more and more with machine learning, and explains them to business teams and regulators [2], [3]. For each key skill: my level today, and the step of my plan that will build it.</p>
+        <details class="bib"><summary>See my skills, level by level</summary><div class="sk-wrap"><table class="sk-tab"><thead><tr><th>Key skill</th><th>My level today</th><th>Next step</th></tr></thead><tbody>
+          <tr><th>Probability &amp; statistics</th><td><span class="lv b">In progress</span>Probability and statistics courses in my applied maths track</td><td>S8 statistics courses, then the master’s at ISFA</td></tr>
+          <tr><th>Machine learning &amp; AI</th><td><span class="lv p">Planned</span>Not started yet</td><td>IATI track from S8 [4], then my 3-month internship [2]</td></tr>
+          <tr><th>Programming &amp; modelling</th><td><span class="lv b">In progress</span>Many MATLAB projects in optimisation and modelling, BE projects in C and C++ (Snake, a simulator)</td><td>Data work during my internships, then the master’s at ISFA</td></tr>
+          <tr><th>Insurance &amp; finance</th><td><span class="lv g">To acquire</span>Discovered through family conversations</td><td>6-month internship at Swiss Life, interview with Benoît Lefebvre</td></tr>
+          <tr><th>Regulation (Solvency II)</th><td><span class="lv g">To acquire</span>Not covered by my courses</td><td>Reading [3], then the master’s at ISFA</td></tr>
+          <tr><th>Actuary title</th><td><span class="lv g">To acquire</span>Not started</td><td>Master’s in actuarial science at ISFA [5], recognised by the Institut des actuaires [6]</td></tr>
+          <tr><th>Explaining models to business teams</th><td><span class="lv b">In progress</span>Internship report in English, customer-facing seasonal jobs</td><td>Swiss Life internship, PPP oral</td></tr>
+        </tbody></table></div></details>
+      </div>
+      <div class="card rv" style="grid-column:1/-1"><h3>Bibliography</h3>
+        <p class="muted" style="margin:0 0 6px">Key readings for each path, and the sources I used to build this portfolio, in IEEE format. My exchanges with role models are cited as personal communications in their own cards.</p>
+        <details class="bib"><summary>See the references</summary>
+          <p class="bib-h">Key readings</p>
+          <ol class="refs bib-l">
+            <li>[1] B. Burnett and D. Evans, <i>Designing Your Life</i>. New York, NY, USA: Knopf, 2016.</li>
+            <li>[2] M. V. Wüthrich and M. Merz, <i>Statistical Foundations of Actuarial Learning and its Applications</i>. Cham, Switzerland: Springer, 2023.</li>
+            <li>[3] European Union, “Directive 2009/138/EC (Solvency II),” 2009. [Online]. Available: <a href="https://eur-lex.europa.eu/eli/dir/2009/138/oj" target="_blank" rel="noopener">eur-lex.europa.eu</a></li>
+            <li>[7] A. V. Oppenheim and R. W. Schafer, <i>Discrete-Time Signal Processing</i>, 3rd ed. Upper Saddle River, NJ, USA: Pearson, 2010.</li>
+            <li>[8] G. Litjens <i>et al.</i>, “A survey on deep learning in medical image analysis,” <i>Medical Image Analysis</i>, vol. 42, pp. 60–88, 2017.</li>
+          </ol>
+          <p class="bib-h">Training and the actuary profession</p>
+          <ol class="refs bib-l">
+            <li>[4] ENSEEIHT, “Semestre 8 – Parcours Intelligence Artificielle et Traitement de l’Information (IATI).” [Online]. Available: <a href="https://formations.univ-toulouse.fr/fr/les-formations/diplome-d-ingenieur-FI/ingenieur-enseeiht-electronique-et-genie-electrique-M34HIZ9G/ingenieur-enseeiht-electronique-et-genie-electrique-M34HIZJJ/semestre-8-parcours-intelligence-artificielle-traitement-de-l-information-iati-ELP1979.html" target="_blank" rel="noopener">formations.univ-toulouse.fr</a> (accessed Dec. 20, 2026).</li>
+            <li>[5] ISFA, Université Claude Bernard Lyon 1. [Online]. Available: <a href="https://isfa.univ-lyon1.fr" target="_blank" rel="noopener">isfa.univ-lyon1.fr</a> (accessed Dec. 20, 2026).</li>
+            <li>[6] Institut des actuaires. [Online]. Available: <a href="https://www.institutdesactuaires.com" target="_blank" rel="noopener">institutdesactuaires.com</a> (accessed Dec. 20, 2026).</li>
+          </ol>
+          <p class="bib-h">Internship offers and role models</p>
+          <ol class="refs bib-l">
+            <li>[9] Siemens, internship offer. [Online]. Available: <a href="https://jobs.siemens.com/fr_FR/externaljobs/JobDetail/526130" target="_blank" rel="noopener">jobs.siemens.com</a> (accessed Dec. 2026).</li>
+            <li>[10] Thales, “Stage Ingénieur IA pour la vérification de logiciels critiques.” [Online]. Available: <a href="https://careers.thalesgroup.com/fr/fr/job/TGPTGWGLOBALR0344353EXTERNALFRFR/STAGE-Ing%C3%A9nieur-IA-pour-la-V%C3%A9rification-de-Logiciels-Critiques-F-H" target="_blank" rel="noopener">careers.thalesgroup.com</a> (accessed Dec. 2026).</li>
+            <li>[11] Indeed, “Traitement d’images médicales” internship search. [Online]. Available: <a href="https://fr.indeed.com/q-traitement-d'images-m%C3%A9dicale-emplois.html" target="_blank" rel="noopener">fr.indeed.com</a> (accessed Dec. 2026).</li>
+            <li>[12] B. Lefebvre, LinkedIn profile. [Online]. Available: <a href="https://www.linkedin.com/in/beno%C3%AEt-lefebvre-1aa79654/" target="_blank" rel="noopener">linkedin.com</a> (accessed Dec. 2026).</li>
+          </ol>
+          <p class="bib-h">Images</p>
+          <ol class="refs bib-l">
+            <li>[13] M. Alex (tennis), R. Mohammed (cinema), A. Mejia (Barcelona), E. Trivelli (Turin). Unsplash License. [Online]. Available: <a href="https://unsplash.com" target="_blank" rel="noopener">unsplash.com</a>. Other photos and illustrations: my own.</li>
+          </ol>
+        </details>
+      </div>
+      <style>
+      .mp-def{font-family:'Outfit',sans-serif;font-size:clamp(19px,2.2vw,24px);line-height:1.35;margin:4px 0 6px;padding-left:14px;border-left:3px solid var(--acc);color:var(--ink)}
+      .plan h4{margin:10px 0 6px;font-size:17px}
+      .pl-top{display:flex;align-items:center;gap:10px}
+      .pl-ic{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;border:1px solid var(--line);color:var(--acc)}
+      .pl-ic .ic{width:22px;height:22px}
+      .pl-tag{font-family:'IBM Plex Mono',monospace;font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+      .pl-tag.main{border-color:var(--acc);color:var(--acc)}.plan p{font-size:15px;margin:0}
+      .sk-wrap{overflow-x:auto;margin-top:8px}
+      .sk-tab{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+      .sk-tab th,.sk-tab td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+      .sk-tab thead th{color:var(--mute);font-size:13px;font-weight:500}
+      .sk-tab tbody th{font-weight:600}
+      .lv{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:11.5px;padding:1px 8px;border-radius:999px;border:1px solid currentColor;margin:0 8px 4px 0}
+      .lv.s{color:#5fd3a0}.lv.p{color:var(--mute);border-style:dashed}.lv.b{color:var(--acc)}.lv.g{color:#f0a35a}
+      .bib summary{cursor:pointer;color:var(--acc);font-weight:600;padding:6px 0}
+      .bib-h{margin:14px 0 6px;font-weight:600;font-size:14px}
+      .bib-l{list-style:none;padding-left:0}
+      </style>
     </div>
+
+    <h3 class="ppp-h">3 role models</h3>
+    <p class="muted ppp-sub">People met through LinkedIn: their profile, our exchange, and what I take from it.</p>
+    <div class="rm-grid">
+        <article class="card rv rm">
+          <div class="rm-id"><span class="rm-av"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></span><div><b>Benoît Lefebvre</b><span class="muted small">AI Actuary · Head of P&amp;C Business Support, AXA France · ENSEEIHT graduate (2008)</span></div></div>
+          <a class="rm-li" href="https://www.linkedin.com/in/beno%C3%AEt-lefebvre-1aa79654/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn profile ↗</a>
+          <p class="rm-lab">The interview</p>
+          <div class="chat"><p class="me">My question <span class="todo">to add</span></p><p class="them">Their answer <span class="todo">to add</span></p><p class="me">…</p></div>
+          <p class="rm-lab">What I take from it</p>
+          <p class="muted" style="margin:0"><span class="todo">to write</span></p>
+          <p class="rm-cite">Personal communication, <span class="todo">date</span>, via LinkedIn</p>
+        </article>
+        <article class="card rv rm">
+          <div class="rm-id"><span class="rm-av"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></span><div><b>Role model 2</b><span class="todo">Name · job title · company</span></div></div>
+          <a class="rm-li is-empty" aria-disabled="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn profile <span class="todo">link to add</span></a>
+          <p class="rm-lab">The interview</p>
+          <div class="chat"><p class="me">My question <span class="todo">to add</span></p><p class="them">Their answer <span class="todo">to add</span></p><p class="me">…</p></div>
+          <p class="rm-lab">What I take from it</p>
+          <p class="muted" style="margin:0"><span class="todo">to write</span></p>
+          <p class="rm-cite">Personal communication, <span class="todo">date</span>, via LinkedIn</p>
+        </article>
+        <article class="card rv rm">
+          <div class="rm-id"><span class="rm-av"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></span><div><b>Role model 3</b><span class="todo">Name · job title · company</span></div></div>
+          <a class="rm-li is-empty" aria-disabled="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn profile <span class="todo">link to add</span></a>
+          <p class="rm-lab">The interview</p>
+          <div class="chat"><p class="me">My question <span class="todo">to add</span></p><p class="them">Their answer <span class="todo">to add</span></p><p class="me">…</p></div>
+          <p class="rm-lab">What I take from it</p>
+          <p class="muted" style="margin:0"><span class="todo">to write</span></p>
+          <p class="rm-cite">Personal communication, <span class="todo">date</span>, via LinkedIn</p>
+        </article>
+    </div>
+
+    <h3 class="ppp-h">3 mobility projects</h3>
+    <div class="rm-grid">
+      <article class="card rv mp"><span class="mp-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/><path d="M12 6v14"/></svg></span><b>Semester exchange</b><span>ETSETB (UPC), Barcelona or Politecnico di Torino</span></article>
+      <article class="card rv mp"><span class="mp-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><b>Working Holiday · Australia</b><span>4 months, during the gap year</span></article>
+      <article class="card rv mp is-empty"><span class="mp-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><b>Third project</b><span class="todo">to define</span></article>
+    </div>
+
+    <h3 class="ppp-h">Action plan</h3>
+    <div class="tlx rv" role="list" aria-label="Action plan timeline">
+      <div class="tx-step now" role="listitem"><span class="tx-dot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-5 9 5-9 5-9-5z"/><path d="M7 12v5c3 2 7 2 10 0v-5"/></svg></span><p class="tx-when">2026 – 2027 · now</p><b>2nd year at ENSEEIHT</b><span>Electronics, electrical engineering &amp; applied maths</span></div>
+      <div class="tx-step" role="listitem"><span class="tx-dot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4a3 3 0 0 0-3 3v.5A3 3 0 0 0 4 10a3 3 0 0 0 1.5 2.6A3 3 0 0 0 7 17a3 3 0 0 0 5 1V5a3 3 0 0 0-3-1z"/><path d="M15 4a3 3 0 0 1 3 3v.5a3 3 0 0 1 2 2.5 3 3 0 0 1-1.5 2.6A3 3 0 0 1 17 17a3 3 0 0 1-5 1"/></svg></span><p class="tx-when">Jan – Mar 2027 · S8</p><b>IATI track</b><span>AI, signal &amp; image processing: the start of my specialisation</span></div>
+      <div class="tx-step" role="listitem"><span class="tx-dot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M9.5 12h1.2l1-2 1.6 4 1-2h.2M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></span><p class="tx-when">Apr – Jun 2027</p><b>Engineering internship · 3 months</b><span>AI for signal and medical image processing, in line with the IATI track</span></div>
+      <div class="tx-gap" role="listitem">
+        <p class="tx-gaptag">Optional gap year · 2027 – 2028</p>
+        <div class="tx-gaprow">
+          <div class="tx-step"><span class="tx-dot alt"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><p class="tx-when">6 months</p><b>Actuarial internship</b><span>Swiss Life, Paris</span></div>
+          <div class="tx-step tx-or"><span class="tx-dot alt"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></span><p class="tx-when">4 months · one of the two</p><b>Internship · computer vision or medical image analysis</b><span class="tx-orw">or</span><b>Working Holiday · Australia</b></div>
+        </div>
+      </div>
+      <div class="tx-step" role="listitem"><span class="tx-dot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><p class="tx-when">Final year</p><b>Semester exchange</b><span>ETSETB (UPC), Barcelona or Politecnico di Torino</span></div>
+      <div class="tx-step" role="listitem"><span class="tx-dot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c4 3 8 3 12 0v-5M22 9v6"/></svg></span><p class="tx-when">After ENSEEIHT</p><b>Engineering degree, then ISFA</b><span>Master’s in actuarial science at ISFA, Lyon, towards the actuary title</span></div>
+    </div>
+    <style>@media(min-width:901px){.tlx{grid-template-columns:1fr 1fr 1fr 1.5fr 1fr 1fr}
+    .tlx .tx-gap{margin-top:-12px;padding:20px 10px 10px}
+    .tlx .tx-gaprow{grid-template-columns:1fr;gap:10px;margin-top:4px}
+    .tlx .tx-gap .tx-step{padding:10px 8px;border:1px dashed color-mix(in srgb,var(--acc) 45%,transparent);border-radius:12px;background:var(--bg)}
+    .tlx .tx-gap .tx-dot{width:40px;height:40px;margin-bottom:6px;box-shadow:none}
+    .tlx .tx-gap .tx-dot .ic{width:20px;height:20px}}</style>
     <div class="docs rv" data-cat="career" style="margin-top:22px"></div>
+    <h3 class="ppp-h">Elevator pitch</h3>
+    <div class="card rv pitch" style="display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;align-items:center">
+      <a href="https://www.youtube.com/shorts/xr5kngRpij8" target="_blank" rel="noopener" aria-label="Watch my elevator pitch on YouTube" style="position:relative;display:grid;place-items:center;aspect-ratio:9/16;max-height:420px;border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);background:radial-gradient(120% 70% at 50% 30%,color-mix(in srgb,var(--acc) 28%,transparent),transparent 70%),var(--bg2);border:1px solid var(--line)"><span style="display:grid;justify-items:center;gap:12px"><svg viewBox="0 0 200 200" width="170" height="170" aria-hidden="true"><g fill="none" stroke-linecap="round"><path d="M52 70a62 62 0 0 0 0 64M36 56a84 84 0 0 0 0 92" stroke="var(--acc)" stroke-width="5" opacity=".9"/><path d="M148 70a62 62 0 0 1 0 64M164 56a84 84 0 0 1 0 92" stroke="var(--acc)" stroke-width="5" opacity=".9"/><path d="M20 44a104 104 0 0 0 0 116M180 44a104 104 0 0 1 0 116" stroke="var(--acc)" stroke-width="5" opacity=".35"/></g><rect x="78" y="40" width="44" height="78" rx="22" fill="var(--ink)"/><g stroke="var(--bg2)" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M86 62h28M86 74h28M86 86h28M86 98h28"/></g><path d="M66 100a34 34 0 0 0 68 0" fill="none" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/><path d="M100 134v26M82 162h36" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/><circle cx="141" cy="44" r="7" fill="var(--acc2)"/></svg><b style="font-family:'Outfit',sans-serif;font-size:18px">Elevator pitch</b><span style="display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--acc) 50%,transparent);font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--acc)"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Watch · YouTube Short</span></span></a>
+      <div><p style="margin:0 0 10px">My elevator pitch, recorded for my personal and professional project.</p><p style="margin:0"><a class="btn" href="https://www.youtube.com/shorts/xr5kngRpij8" target="_blank" rel="noopener">Watch on YouTube ↗</a></p></div>
+    </div>
+    <style>@media(max-width:700px){.card.pitch{grid-template-columns:1fr!important}.card.pitch>div:first-child{max-width:300px;margin:0 auto;width:100%}}</style>
     <div class="docs rv" data-cat="pitch" style="margin-top:12px"></div>
     <div class="docs rv" data-cat="oral" style="margin-top:12px"></div>
   </div>
@@ -861,7 +1145,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 </style>
 <footer><div class="wrap">
   <span>Roman Tachon · ENSEEIHT, Toulouse INP · 2026–2027</span>
-  <span>Cover art: Thomas Lafourcade. Built with the help of generative AI for design and translation.</span>
+  <span>Built with the help of generative AI for design and translation.</span>
 </div></footer>
 
 <!-- Design-specific layouts -->
@@ -920,7 +1204,15 @@ html[data-design=cine] .btn{text-transform:uppercase;letter-spacing:.1em;font-si
 :root.ge .wave i{background:var(--acc2)}
 :root.ge .docs{background:var(--card)}
 :root.ge footer{background:var(--card)}
-:root.ge #fx.go-ge i:first-child{top:0;bottom:0;height:auto;left:0;right:auto;width:2px;opacity:0;background:var(--acc2);animation:scan2 .55s cubic-bezier(.6,0,.4,1)}
+:root.ge #fx.go-ge i:first-child{top:0;left:0;right:auto;height:3px;width:100%;transform-origin:0 50%;background:linear-gradient(90deg,var(--acc),var(--gold,var(--acc2)));animation:bar .75s cubic-bezier(.65,0,.35,1) forwards}
+@keyframes bar{0%{transform:scaleX(0);opacity:1}70%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+:root.ge .view.on{animation:vin2 .6s cubic-bezier(.2,.7,.2,1)}
+@keyframes vin2{from{opacity:0;transform:translateY(10px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+:root.ge .view.on .vh h2{animation:wipe .75s .08s cubic-bezier(.65,0,.35,1) both}
+@keyframes wipe{from{clip-path:inset(-10% 100% -10% 0)}to{clip-path:inset(-10% 0 -10% 0)}}
+:root.ge .view.on .vh p,:root.ge .view.on .vh .kick{animation:fup .5s .3s ease both}
+@keyframes fup{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){:root.ge .view.on,:root.ge .view.on .vh h2,:root.ge .view.on .vh p,:root.ge .view.on .vh .kick{animation:none}}
 @keyframes scan2{from{left:0;opacity:.8}to{left:100%;opacity:0}}
 :root.ge .dlg{background:rgba(19,32,48,.82)}
 :root.ge .cover span{color:#fff}
@@ -1048,14 +1340,125 @@ html[data-design=neo] .badge{border-radius:0}
 #switch button[aria-pressed=true]{background:var(--acc);color:var(--on);font-weight:600}
 @media(max-width:620px){#switch span{display:none}#switch{left:12px;right:12px}}
 </style>
-<div id="switch" role="group" aria-label="Colour preview">
-  <span>Background</span>
-  <button data-p="pcb">PCB green &amp; gold</button>
-  <button data-p="lab">Lab white &amp; orange</button>
-  <button data-p="ivory">Ivory &amp; navy</button>
-  <button data-p="scope">Scope black &amp; green</button>
-  <button data-p="graphite">Current</button>
+<div id="switch" role="group" aria-label="Design preview" hidden>
+  <span>Design</span>
+  <button data-bgv="black">Pure black</button>
+  <button data-bgv="ivoire">Ivory &amp; leather</button>
 </div>
+<style>
+#switch .sw-sep{border-left:1px solid var(--line);margin-left:4px;padding-left:10px}
+#switch button.sw{min-height:32px;width:32px;padding:0;margin:0 2px;border-radius:50%;background:linear-gradient(135deg,var(--a) 0 55%,var(--b) 55% 100%);box-shadow:0 0 0 1px var(--line)}
+#switch button.sw[aria-pressed=true]{background:linear-gradient(135deg,var(--a) 0 55%,var(--b) 55% 100%);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--acc)}
+html{--hd:'Outfit',system-ui,sans-serif!important;--bd:'DM Sans',system-ui,sans-serif!important;--hdw:700!important;--hdls:-.015em!important}
+html .hero h1,html .brand{font-family:'Outfit',system-ui,sans-serif!important;font-weight:700;letter-spacing:-.025em}
+html[data-pc=bordeaux]{color-scheme:light;--bg:#f8f5ef!important;--bg2:#fffcf8!important;--card:#fffcf8!important;--ink:#1f1a1c!important;--mute:#5d5558!important;--acc:#8c1c2b!important;--acc2:#7a5a22!important;--gold:#c49a45!important;--on:#fffcf8!important;--line:rgba(31,26,28,.12)!important}
+html[data-pc=nuit]{color-scheme:dark;--bg:#0f1724!important;--bg2:#162132!important;--card:#162132!important;--ink:#e9edf3!important;--mute:#9aa8bb!important;--acc:#d07a3e!important;--acc2:#8fb3d9!important;--gold:#d07a3e!important;--on:#160b02!important;--line:rgba(233,237,243,.12)!important}
+html[data-pc=sapin]{color-scheme:light;--bg:#f4f1ea!important;--bg2:#fffdf8!important;--card:#fffdf8!important;--ink:#1b2620!important;--mute:#56615a!important;--acc:#1f5c4a!important;--acc2:#8a5a1c!important;--gold:#c8862e!important;--on:#fffdf8!important;--line:rgba(27,38,32,.12)!important}
+html[data-pc=graphite]{color-scheme:light;--bg:#f5f5f3!important;--bg2:#ffffff!important;--card:#ffffff!important;--ink:#16181b!important;--mute:#5a5d62!important;--acc:#d2372b!important;--acc2:#2b5d8a!important;--gold:#2b5d8a!important;--on:#ffffff!important;--line:rgba(22,24,27,.12)!important}
+html[data-pc^=nuit]{color-scheme:dark;--bg:#0f1724!important;--bg2:#162132!important;--card:#162132!important;--ink:#e9edf3!important;--mute:color-mix(in srgb,#e9edf3 62%,#0f1724)!important;--line:color-mix(in srgb,#e9edf3 12%,transparent)!important;--acc2:var(--acc)!important;--gold:var(--acc)!important;--ch2:var(--acc)!important;--lab:'IBM Plex Mono',ui-monospace,monospace!important}
+html[data-pc^=nuit] body{background:var(--bg)}
+html[data-pc^=nuit] #deco{display:block!important;background:radial-gradient(color-mix(in srgb,var(--ink) 9%,transparent) 1px,transparent 1.4px) 0 0/24px 24px!important}
+html[data-pc^=nuit] header.site-hd{border-bottom:1px solid var(--line)!important;background:color-mix(in srgb,var(--bg) 92%,transparent)!important}
+html[data-pc^=nuit] header.site-hd::before{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,var(--acc) 20%,var(--acc) 35%,transparent 36%,transparent 64%,var(--acc) 65%,var(--acc) 80%,transparent)}
+html[data-pc^=nuit][data-skin][data-design] .kick{font-family:var(--lab)!important;font-style:normal!important;font-weight:500!important;font-size:13px!important;letter-spacing:.08em!important;text-transform:uppercase;color:var(--acc)!important}
+html[data-pc^=nuit][data-skin][data-design] .kick::before{content:"";display:inline-block;width:8px;height:8px;margin-right:10px;vertical-align:1px;background:var(--acc);border-radius:1px}
+html[data-pc^=nuit][data-skin][data-design] :is(.where,.tl time,.act time,.glance dt,.tx-when){font-family:var(--lab)!important;font-size:13px!important;letter-spacing:.03em;color:var(--acc)!important}
+html[data-pc^=nuit][data-skin][data-design] .card{border-top:1px solid var(--line)!important;position:relative}
+html[data-pc^=nuit][data-skin][data-design] .card::before{content:"";position:absolute;left:0;top:-3px;width:5px;height:5px;background:var(--acc);border-radius:50%}
+html[data-pc^=nuit][data-skin][data-design] .card:hover{border-top-color:var(--acc)!important}
+html[data-pc^=nuit][data-skin][data-design] .tl .card::before{left:-26px;top:26px;width:12px;height:12px;background:var(--bg);border:2px solid var(--acc);border-radius:50%}
+html[data-pc^=nuit][data-skin][data-design] .btn{background:var(--acc)!important;border-color:var(--acc)!important;color:var(--on)!important;border-radius:8px!important}
+html[data-pc^=nuit][data-skin][data-design] :is(.btn.o,.btn.ghost){background:transparent!important;color:var(--ink)!important;border-color:var(--line)!important}
+html[data-pc^=nuit][data-skin][data-design] :is(.btn.o,.btn.ghost):hover{border-color:var(--acc)!important;color:var(--acc)!important}
+html[data-pc^=nuit][data-skin][data-design] :is(.mini,.subs button,.places button){border-radius:8px!important}
+html[data-pc^=nuit][data-skin][data-design] .subs button[aria-selected=true]{background:var(--acc)!important;border-color:var(--acc)!important;color:var(--on)!important}
+html[data-pc^=nuit] :is(.badge,.st-pill){background:transparent!important;color:var(--acc)!important;border:1px solid color-mix(in srgb,var(--acc) 60%,transparent)!important;border-radius:6px!important;font-family:var(--lab)!important;font-weight:500!important}
+html[data-pc^=nuit] .pf-tag{background:var(--acc)!important;color:var(--on)!important}
+html[data-pc^=nuit] .chat .me{background:var(--acc)!important;color:var(--on)!important}
+html[data-pc^=nuit] .chat .them{background:var(--bg2)!important}
+html[data-pc^=nuit] .tx-dot{background:var(--bg2)!important;color:var(--acc)!important;border:2px solid var(--acc)}
+html[data-pc^=nuit] .tx-step.now .tx-dot{background:var(--acc)!important;color:var(--on)!important}
+html[data-pc^=nuit] .tlx::before{background:var(--acc)!important;height:2px}
+html[data-pc^=nuit] :is(.tx-gaptag){background:var(--bg)!important;border-color:var(--line)!important}
+html[data-pc^=nuit] :is(.rm-av,.mp-ic){background:var(--bg2)!important;color:var(--acc)!important}
+html[data-pc^=nuit] :is(.pframe,.car-sec,.tx-gap,.docs){border-color:color-mix(in srgb,var(--acc) 45%,transparent)!important}
+html[data-pc^=nuit] #mapLand path,html[data-pc^=nuit] .worldmap .land{fill:#26344a!important;stroke:var(--bg)!important}
+html[data-pc^=nuit] footer{border-top:1px solid var(--line)!important}
+html[data-pc^=nuit] :is(.photo,.gal figure){border-radius:8px!important}
+html[data-pc^=nuit] ::selection{background:color-mix(in srgb,var(--acc) 40%,transparent)}
+.wrap{max-width:1040px!important;padding-left:clamp(22px,6vw,80px)!important;padding-right:clamp(22px,6vw,80px)!important}
+html[data-skin][data-tone][data-design] .btn,html[data-skin][data-tone][data-design] .btn.o,html[data-skin][data-tone][data-design] .btn.ghost{background:transparent!important;color:var(--ink)!important;border:1px solid color-mix(in srgb,var(--ink) 28%,transparent)!important;font-family:'DM Sans',system-ui,sans-serif!important;font-weight:600!important;letter-spacing:0!important;text-transform:none!important}
+html[data-skin][data-tone][data-design] .btn:hover{border-color:var(--acc)!important;color:var(--acc)!important;background:color-mix(in srgb,var(--acc) 8%,transparent)!important;box-shadow:none!important}
+html body{font-family:'DM Sans',system-ui,sans-serif;font-size:16.5px;line-height:1.66;-webkit-font-smoothing:antialiased;font-feature-settings:'ss01'}
+html[data-skin] .hero h1{font-family:'Outfit',system-ui,sans-serif!important;font-weight:700!important;letter-spacing:-.035em!important;line-height:1}
+html[data-skin] :is(h2,.vh h2){font-family:'Outfit',system-ui,sans-serif!important;font-weight:600!important;letter-spacing:-.025em!important}
+html[data-skin] :is(h3,.ppp-h,.car-h,.skc header b,.act b){font-family:'Outfit',system-ui,sans-serif!important;font-weight:600!important;letter-spacing:-.01em!important}
+html[data-skin] .uvp{font-family:'Outfit',system-ui,sans-serif!important;font-weight:400;letter-spacing:-.01em}
+html[data-skin][data-design] :is(.kick,.where,.tl time,.act time,.glance dt,.tx-when,.st-pill,.badge,.pf-tag,.pf-meta){font-family:'IBM Plex Mono',ui-monospace,monospace!important;letter-spacing:.02em!important}
+html[data-skin][data-design] .kick{font-size:13px!important;text-transform:uppercase;letter-spacing:.1em!important}
+html[data-skin] .tabs a{font-family:'DM Sans',system-ui,sans-serif!important;font-weight:500!important}
+html[data-lite][data-skin][data-tone]{color-scheme:light;--bg:#f3f6f9!important;--bg2:#e9eef3!important;--card:#ffffff!important;--ink:#17222f!important;--mute:color-mix(in srgb,#17222f 64%,#f3f6f9)!important;--acc:#0e7c9a!important;--acc2:#c47f12!important;--gold:#c47f12!important;--ch2:#c47f12!important;--on:#ffffff!important;--line:rgba(23,34,47,.11)!important}
+html[data-lite] body{background:var(--bg)}
+html[data-lite] #deco{display:block!important;background:radial-gradient(rgba(23,34,47,.07) 1px,transparent 1.3px) 0 0/26px 26px!important}
+html[data-lite] header.site-hd{background:color-mix(in srgb,#ffffff 86%,transparent)!important;border-bottom:1px solid var(--line)!important}
+html[data-lite][data-skin][data-design] .card{background:#fff!important;border:1px solid var(--line)!important;border-radius:14px!important;padding:20px 22px!important;box-shadow:0 1px 2px rgba(23,34,47,.04),0 14px 30px -22px rgba(23,34,47,.28)!important}
+html[data-lite][data-skin][data-design] .card:hover{border-color:color-mix(in srgb,var(--acc) 40%,var(--line))!important;box-shadow:0 2px 4px rgba(23,34,47,.05),0 20px 40px -24px rgba(14,124,154,.35)!important}
+html[data-lite][data-skin][data-design] .glance .card{border-top:3px solid var(--acc)!important}
+html[data-lite][data-skin][data-design] .vh{border-bottom:0}
+html[data-lite] :is(.pframe,.car-sec,.tx-gap,.docs){background:color-mix(in srgb,var(--acc) 4%,#fff)!important;border-color:color-mix(in srgb,var(--acc) 35%,transparent)!important;border-radius:16px!important}
+html[data-lite] :is(.snakebox,.pobox){background:#fff!important}
+html[data-lite] .tx-dot{background:#fff!important;color:var(--acc)!important;border:2px solid var(--acc)}
+html[data-lite] .tx-step.now .tx-dot{background:var(--acc)!important;color:#fff!important}
+html[data-lite] .tlx::before{background:linear-gradient(90deg,var(--acc),var(--acc2))!important;height:3px}
+html[data-lite] .tx-gaptag{background:#fff!important}
+html[data-lite] .chat .me{background:var(--acc)!important;color:#fff!important}
+html[data-lite] .chat .them{background:var(--bg2)!important}
+html[data-lite] :is(.rm-av,.mp-ic){background:color-mix(in srgb,var(--acc) 10%,#fff)!important;color:var(--acc)!important}
+html[data-lite] #mapLand path,html[data-lite] .worldmap .land{fill:#d6dee7!important;stroke:#fff!important}
+html[data-lite] .photo,html[data-lite] .gal figure{border-radius:12px!important;background:var(--bg2)!important}
+html[data-lite] .portrait{background:#fff!important;border:1px solid var(--line)!important;border-radius:18px!important}
+html[data-lite] footer{background:#fff!important;border-top:1px solid var(--line)!important}
+html[data-lite] .hero::before{opacity:.22!important}
+html[data-lite] #switch{background:rgba(255,255,255,.9)}
+html[data-bgv=graphite][data-skin][data-tone]{--bg:#1a1917!important;--bg2:#24221f!important;--card:#24221f!important;--ink:#f3f0ea!important;--mute:color-mix(in srgb,#f3f0ea 64%,#1a1917)!important;--line:rgba(243,240,234,.13)!important;--acc:#72d4ef!important;--acc2:#f4bf6c!important;--gold:#f4bf6c!important;--ch2:#f4bf6c!important;--on:#0b1a24!important}
+html[data-bgv=pcb][data-skin][data-tone]{--bg:#121d1a!important;--bg2:#1a2824!important;--card:#1a2824!important;--ink:#eef3ef!important;--mute:color-mix(in srgb,#eef3ef 64%,#121d1a)!important;--line:rgba(238,243,239,.13)!important;--acc:#f0b45a!important;--acc2:#5fd0b0!important;--gold:#5fd0b0!important;--ch2:#5fd0b0!important;--on:#1c1402!important}
+html[data-bgv=plum][data-skin][data-tone]{--bg:#1c1822!important;--bg2:#262130!important;--card:#262130!important;--ink:#f1eef5!important;--mute:color-mix(in srgb,#f1eef5 64%,#1c1822)!important;--line:rgba(241,238,245,.13)!important;--acc:#6fe3c4!important;--acc2:#ff8f7a!important;--gold:#ff8f7a!important;--ch2:#ff8f7a!important;--on:#08221a!important}
+html[data-bgv=black][data-skin][data-tone]{--bg:#111214!important;--bg2:#1a1b1e!important;--card:#1a1b1e!important;--ink:#f2f3f5!important;--mute:color-mix(in srgb,#f2f3f5 62%,#111214)!important;--line:rgba(242,243,245,.12)!important;--acc:#72d4ef!important;--acc2:#f4bf6c!important;--gold:#f4bf6c!important;--ch2:#f4bf6c!important;--on:#0b1a24!important}
+html[data-bgv] body{background:var(--bg)!important}
+html[data-bgv] header.site-hd{background:color-mix(in srgb,var(--bg) 90%,transparent)!important}
+html[data-bgv] #mapLand path,html[data-bgv] .worldmap .land{fill:color-mix(in srgb,var(--ink) 16%,var(--bg))!important;stroke:var(--bg)!important}
+html[data-bgv] footer{background:var(--bg)!important}
+html[data-bgv] .photo{background:var(--bg2)!important}
+html[data-bgv=ivoire][data-lite][data-skin][data-tone]{color-scheme:light;--bg:#f6f0e4!important;--bg2:#efe6d6!important;--card:#fbf7ef!important;--ink:#3a2a20!important;--mute:color-mix(in srgb,#3a2a20 68%,#f6f0e4)!important;--line:rgba(58,42,32,.14)!important;--acc:#7a1f2b!important;--acc2:#9a6236!important;--gold:#9a6236!important;--ch2:#9a6236!important;--on:#fbf7ef!important}
+html[data-bgv=ivoire] #deco{background:radial-gradient(rgba(58,42,32,.07) 1px,transparent 1.3px) 0 0/26px 26px!important}
+html[data-bgv=ivoire] header.site-hd{background:color-mix(in srgb,#f6f0e4 90%,transparent)!important;border-bottom:1px solid rgba(58,42,32,.18)!important}
+html[data-bgv=ivoire][data-skin][data-design] .card{background:var(--card)!important;border-color:var(--line)!important;box-shadow:0 1px 2px rgba(58,42,32,.05),0 14px 30px -22px rgba(58,42,32,.35)!important}
+html[data-bgv=ivoire][data-skin][data-design] .card:hover{border-color:color-mix(in srgb,var(--acc) 40%,var(--line))!important;box-shadow:0 2px 4px rgba(58,42,32,.06),0 20px 40px -24px rgba(122,31,43,.35)!important}
+html[data-bgv=ivoire] :is(.pframe,.car-sec,.tx-gap,.docs){background:color-mix(in srgb,var(--acc) 4%,var(--card))!important;border-color:color-mix(in srgb,var(--acc) 30%,transparent)!important}
+html[data-bgv=ivoire] :is(.snakebox,.pobox,.tx-gaptag,.portrait){background:var(--card)!important}
+html[data-bgv=ivoire] .tx-dot{background:var(--card)!important}
+html[data-bgv=ivoire] .tx-step.now .tx-dot,html[data-bgv=ivoire] .chat .me{background:var(--acc)!important;color:var(--on)!important}
+html[data-bgv=ivoire] :is(.rm-av,.mp-ic){background:color-mix(in srgb,var(--acc) 9%,var(--card))!important}
+html[data-bgv=ivoire][data-skin][data-design] .skc header svg{background:#efe6d6!important;stroke:#7a5a44!important}
+html[data-bgv=ivoire] footer{background:var(--bg2)!important}
+html[data-bgv=ivoire] #switch{background:rgba(251,247,239,.92)}
+@keyframes rtfade{from{opacity:0}to{opacity:1}}
+html .view.on{animation:rtfade .5s ease-out!important}
+html .sp.on{animation:rtfade .4s ease-out!important}
+html .view.on h2{animation:none}
+html .rv{transform:none!important;transition:opacity .6s ease-out!important}
+#fx{display:none!important}
+html[data-skin][data-design] .skc header svg{width:46px!important;height:46px!important;padding:10px!important;border-radius:12px!important;background:#e6ebf1!important;stroke:#3f5a73!important;stroke-width:1.8!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
+html[data-pc=nuit-mint]{--acc:#3ccfb0!important;--on:#04201a!important}
+html[data-pc=nuit-sky]{--acc:#5aa9ff!important;--on:#04121f!important}
+html[data-pc=nuit-violet]{--acc:#a58bff!important;--on:#120a2a!important}
+html[data-pc=nuit-gold]{--acc:#e0b450!important;--on:#1c1402!important}
+html[data-pc=nuit-rose]{--acc:#ef5f7a!important;--on:#22060c!important}
+html[data-pc^=nuit] .card,html[data-pc^=nuit] header.site-hd{background:var(--card)!important}
+html[data-pc^=nuit] .card{box-shadow:none!important}
+html[data-pc^=nuit] .photo{background:var(--bg2)!important}
+.brand svg.rtm{width:38px;height:38px;flex:none;display:block}
+</style>
 
 <!-- Documents -->
 <style>
@@ -1082,6 +1485,274 @@ html[data-design=neo] .badge{border-radius:0}
 #viewer iframe,#viewer video{flex:1;border:1px solid var(--line);border-radius:12px;background:#111;width:100%;min-height:0}
 #viewer .bar{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}
 </style>
+<style>
+/* ===== Design proposals: rounder, easier to scan. html[data-skin] overrides the current "datasheet" look ===== */
+html[data-skin]{--r:14px}
+html[data-skin=clean][data-pal]{color-scheme:light;--bg:#ffffff;--bg2:#f5f7fb;--card:#ffffff;--ink:#101828;--mute:#526077;--acc:#1f4fb8;--acc2:#1f4fb8;--gold:#d99a1e;--on:#ffffff;--line:#e3e8f0;--grid:transparent}
+html[data-skin=soft][data-pal]{color-scheme:light;--bg:#edf1f6;--bg2:#ffffff;--card:#ffffff;--ink:#14213d;--mute:#56627a;--acc:#24477f;--acc2:#24477f;--gold:#e2a63b;--on:#ffffff;--line:#dfe5ee;--grid:transparent}
+html[data-skin] body{font-size:16.5px;line-height:1.62}
+html[data-skin] #deco{background-image:none!important}
+html[data-skin] header.site-hd{border-bottom:1px solid var(--line)!important;box-shadow:0 1px 0 rgba(16,24,40,.03)}
+html[data-skin] header.site-hd::after{display:none}
+html[data-skin][data-design] .tabs a{text-transform:none;font-size:15px;letter-spacing:0;font-weight:600;border-radius:999px;padding:8px 14px}
+html[data-skin] .tabs a::after{display:none!important}
+html[data-skin] .tabs a[aria-current=page]{background:color-mix(in srgb,var(--acc) 11%,transparent);color:var(--acc)}
+html[data-skin][data-design] .card{border:1px solid var(--line)!important;border-radius:18px;box-shadow:0 1px 2px rgba(16,24,40,.05),0 10px 26px -18px rgba(16,24,40,.28)}
+html[data-skin][data-design] .card:hover{border-color:color-mix(in srgb,var(--acc) 35%,var(--line))!important;box-shadow:0 2px 4px rgba(16,24,40,.06),0 18px 36px -20px rgba(16,24,40,.35)}
+html[data-skin][data-design] .vh{border-left:0;padding-left:0}
+html[data-skin][data-design] .kick{display:inline-block;font-family:var(--bd);font-size:13px;font-weight:600;letter-spacing:.01em;color:var(--acc);background:color-mix(in srgb,var(--acc) 9%,transparent);padding:4px 12px;border-radius:999px;margin-bottom:10px}
+html[data-skin][data-design] .kick::before{display:none}
+html[data-skin][data-design] .where,html[data-skin] .tl time,html[data-skin] .act time,html[data-skin] .glance dt{font-family:var(--bd)!important;font-weight:600;font-size:14.5px;color:var(--acc);letter-spacing:0}
+html[data-skin][data-design] .badge{border-radius:999px;font-family:var(--bd);font-weight:600;padding:3px 11px}
+html[data-skin][data-design] .btn,html[data-skin][data-design] .mini,html[data-skin][data-design] .subs button,html[data-skin][data-design] .places button{border-radius:999px}
+html[data-skin][data-design] .subs button[aria-selected=true]{box-shadow:0 6px 14px -8px color-mix(in srgb,var(--acc) 80%,transparent)}
+html[data-skin][data-design] .portrait,html[data-skin][data-design] .logo,html[data-skin] .photo,html[data-skin] .gal figure{border-radius:14px}
+html[data-skin][data-design] .portrait{border-top:1px solid var(--line)}
+html[data-skin] .docs{border-radius:16px}
+html[data-skin] .pframe{border-radius:22px}
+html[data-skin] .pf-bar{border-radius:17px 17px 0 0}
+html[data-skin] h2{letter-spacing:-.02em}
+html[data-skin] .vh h2{font-size:clamp(32px,4.4vw,50px)}
+html[data-skin] .vh p{font-size:18px}
+/* Clean white: flat cards on white, blue accents, strong section contrast */
+html[data-skin=clean][data-design] .card{box-shadow:none;background:#fff}
+html[data-skin=clean] .view{background:linear-gradient(var(--bg2),var(--bg2)) top/100% 340px no-repeat}
+html[data-skin=clean] footer{background:var(--bg2)}
+/* Soft slate: tinted page, white floating cards, larger radius */
+html[data-skin=soft][data-design] .card{border-color:transparent!important;border-radius:22px;box-shadow:0 1px 3px rgba(20,33,61,.06),0 16px 36px -22px rgba(20,33,61,.35)}
+html[data-skin=soft] .photo,html[data-skin=soft] .gal figure{border-radius:16px}
+html[data-skin=soft] .tx-dot{box-shadow:0 0 0 6px var(--bg),0 6px 16px -6px rgba(20,33,61,.5)}
+#switch button[aria-pressed=true]{background:var(--acc);color:var(--on)}
+/* Rounded: colour variants */
+html[data-skin=round][data-tone=forest]{--bg:#f5f3ec;--bg2:#fffdf7;--card:#fffdf7;--ink:#17261f;--mute:#56645c;--acc:#1f5240;--acc2:#8a6424;--gold:#c08a2e;--on:#fffdf7;--line:rgba(23,38,31,.12)}
+html[data-skin=round][data-tone=bordeaux]{--bg:#f7f3ef;--bg2:#fffcf9;--card:#fffcf9;--ink:#2a1a1f;--mute:#6a5a5e;--acc:#7a1f33;--acc2:#8c6a2b;--gold:#c8963e;--on:#fffcf9;--line:rgba(42,26,31,.12)}
+html[data-skin=round][data-tone=teal]{--bg:#f2f6f6;--bg2:#ffffff;--card:#ffffff;--ink:#132a2e;--mute:#53676b;--acc:#0f5e66;--acc2:#a8502f;--gold:#d9734e;--on:#ffffff;--line:rgba(19,42,46,.12)}
+html[data-skin=round][data-tone=charcoal]{--bg:#f4f3f0;--bg2:#ffffff;--card:#ffffff;--ink:#1d2026;--mute:#5d616b;--acc:#2b2f36;--acc2:#9a5f12;--gold:#d4892a;--on:#ffffff;--line:rgba(29,32,38,.12)}
+@media(max-width:620px){#switch{overflow-x:auto;justify-content:flex-start}#switch button{flex:none}}
+
+/* ===== Signal & risk: electronics x actuarial science, quiet dark theme ===== */
+html[data-skin=sigma][data-pal]{color-scheme:dark;--hd:'Sora',system-ui,sans-serif;--bd:'IBM Plex Sans',system-ui,sans-serif;--lab:'IBM Plex Sans',system-ui,sans-serif;--bg:#232d3c;--bg2:#2b3647;--card:#2b3647;--ink:#f1f4f8;--mute:#b6c1cf;--acc:#72d4ef;--acc2:#f4bf6c;--gold:#f4bf6c;--ch2:#f4bf6c;--on:#0b1a24;--line:rgba(241,244,248,.13);--r:12px;--hdw:600;--hdls:-.02em}
+html[data-skin=sigma] body{background:var(--bg);font-size:16.5px;line-height:1.62}
+html[data-skin=sigma] #deco{background-image:radial-gradient(rgba(241,244,248,.09) 1px,transparent 1.2px)!important;background-size:26px 26px!important}
+html[data-skin=sigma] header.site-hd{background:color-mix(in srgb,var(--bg) 88%,transparent)!important;border-bottom:1px solid var(--line)!important}
+html[data-skin=sigma] header.site-hd::after{display:none}
+html[data-skin=sigma][data-design] .tabs a{text-transform:none;letter-spacing:0;font-size:15px;font-weight:500}
+html[data-skin=sigma] .tabs a::after{background:linear-gradient(90deg,var(--acc),var(--acc2))!important;height:2px;animation:none!important}
+html[data-skin=sigma] .tabs a[aria-current=page]{color:var(--ink)}
+html[data-skin=sigma] .hero{position:relative}
+html[data-skin=sigma] .hero::before{content:"";position:absolute;right:-4%;top:8%;width:62%;height:70%;filter:brightness(1.2);background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20300%22%3E%3Cpath%20d%3D%22M0%20250%20C120%20250%20170%20245%20220%20200%20S280%2040%20300%2040%20S340%20150%20380%20200%20S480%20250%20600%20250%22%20fill%3D%22none%22%20stroke%3D%22%23f0b45a%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%2040%20V250%22%20stroke%3D%22%23f0b45a%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%206%22/%3E%3Cpath%20d%3D%22M0%20150%20C40%2090%2080%2090%20120%20150%20S200%20210%20240%20150%20S320%2090%20360%20150%20S440%20210%20480%20150%20S560%2090%20600%20150%22%20fill%3D%22none%22%20stroke%3D%22%235cc8e8%22%20stroke-width%3D%222%22/%3E%3C/svg%3E") center/contain no-repeat;opacity:.16;pointer-events:none;z-index:0}
+html[data-skin=sigma] .hero>*{position:relative;z-index:1}
+html[data-skin=sigma][data-design] .card{background:var(--card);border:1px solid var(--line)!important;border-radius:12px;box-shadow:none}
+html[data-skin=sigma][data-design] .card{box-shadow:0 1px 2px rgba(10,16,26,.25),0 14px 30px -22px rgba(10,16,26,.6)}
+html[data-skin=sigma][data-design] .card:hover{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))!important;box-shadow:inset 3px 0 0 var(--acc),0 18px 40px -24px rgba(10,16,26,.7)}
+html[data-skin=sigma][data-design] .vh{border-left:0;padding-left:0}
+html[data-skin=sigma][data-design] .kick{display:inline-block;font-family:var(--bd);font-size:14px;font-weight:500;letter-spacing:0;color:var(--acc);background:none;padding:0;border-radius:0}
+html[data-skin=sigma][data-design] .kick::before{content:"";display:inline-block;width:28px;height:2px;margin-right:10px;vertical-align:4px;border-radius:2px;background:linear-gradient(90deg,var(--acc),var(--acc2));box-shadow:none;animation:none}
+html[data-skin=sigma][data-design] .where,html[data-skin=sigma] .tl time,html[data-skin=sigma] .act time,html[data-skin=sigma] .glance dt{font-family:var(--bd)!important;font-weight:500;font-size:14.5px;color:var(--acc2);letter-spacing:0}
+html[data-skin=sigma][data-design] .badge{border-radius:6px;font-family:var(--bd);font-weight:600;background:transparent;color:var(--acc);border:1px solid color-mix(in srgb,var(--acc) 55%,transparent)}
+html[data-skin=sigma][data-design] .btn,html[data-skin=sigma][data-design] .mini,html[data-skin=sigma][data-design] .subs button,html[data-skin=sigma][data-design] .places button{border-radius:8px}
+html[data-skin=sigma][data-design] .portrait,html[data-skin=sigma][data-design] .logo,html[data-skin=sigma] .photo,html[data-skin=sigma] .gal figure{border-radius:10px}
+html[data-skin=sigma][data-design] .portrait{border:1px solid var(--line);background:var(--card)}
+html[data-skin=sigma] .photo{background:color-mix(in srgb,var(--ink) 5%,var(--card))!important;border-color:var(--line)!important}
+html[data-skin=sigma] #mapLand path,html[data-skin=sigma] .worldmap .land{fill:#3c4a5e!important;stroke:var(--bg)!important}
+html[data-skin=sigma] .worldmap>svg{background:#26313f!important}
+html[data-skin=sigma] .pframe{border-color:color-mix(in srgb,var(--acc) 55%,transparent);background:color-mix(in srgb,var(--acc) 3%,transparent);border-radius:16px}
+html[data-skin=sigma] .pf-tag{background:var(--acc2);color:#1b1404}
+html[data-skin=sigma] .pf-bar{border-radius:11px 11px 0 0}
+html[data-skin=sigma] .docs{border-radius:12px}
+html[data-skin=sigma] footer{background:#1d2633}
+html[data-skin=sigma] .vh h2{font-size:clamp(32px,4.4vw,50px)}
+html[data-skin=sigma] .tx-step.now .tx-dot{background:var(--acc2)}
+
+/* Signal & risk: colour duos (signal / risk) */
+html[data-skin=sigma][data-tone=mint]{--acc:#72e3bd;--acc2:#ff9077;--gold:#ff9077;--ch2:#ff9077;--on:#08221a}
+html[data-skin=sigma][data-tone=ice]{--acc:#94bfff;--acc2:#f497b4;--gold:#f497b4;--ch2:#f497b4;--on:#0b1830}
+html[data-skin=sigma][data-tone=teal]{--acc:#4fd6c8;--acc2:#ecc75f;--gold:#ecc75f;--ch2:#ecc75f;--on:#062220}
+html[data-skin=sigma][data-tone=violet]{--acc:#b3a6ff;--acc2:#c8f06e;--gold:#c8f06e;--ch2:#c8f06e;--on:#14102e}
+
+/* Landscape screens: slightly more compact layout */
+@media (min-width:900px) and (orientation:landscape){
+ .wrap{max-width:1100px}
+ html body{font-size:15.5px!important;line-height:1.58!important}
+ :root .hero h1,html[data-skin] .hero h1{font-size:clamp(40px,5.2vw,66px)!important}
+ :root .vh h2,html[data-skin] .vh h2,h2{font-size:clamp(28px,3.1vw,38px)!important}
+ :root .vh p,html[data-skin] .vh p{font-size:16.5px!important}
+ .view{padding:30px 0 64px}
+ .hero{min-height:min(58vh,520px)!important;gap:28px}
+ .portrait{max-width:300px;justify-self:end}
+ h3{font-size:18px}
+ .ppp-h{font-size:20px;margin-top:30px}
+}
+
+/* ===== Editorial: paper, ink, one accent, serif headlines, almost no boxes ===== */
+html[data-skin=edito][data-pal]{color-scheme:light;--hd:'Fraunces',Georgia,serif;--bd:'Inter',system-ui,sans-serif;--lab:'Inter',system-ui,sans-serif;--bg:#fbfaf6;--bg2:#f2efe7;--card:transparent;--ink:#161514;--mute:#5f5b55;--acc:#c8402a;--acc2:#c8402a;--gold:#c8402a;--ch2:#161514;--on:#ffffff;--line:rgba(22,21,20,.14);--r:0px}
+html[data-skin=edito][data-tone=blue]{--acc:#1d4ed8;--acc2:#1d4ed8;--gold:#1d4ed8}
+html[data-skin=edito][data-tone=green]{--acc:#1f6b4a;--acc2:#1f6b4a;--gold:#1f6b4a}
+html[data-skin=edito] body{background:var(--bg)}
+html[data-skin=edito] #deco{display:none}
+html[data-skin=edito] header.site-hd{background:color-mix(in srgb,var(--bg) 94%,transparent)!important;border-bottom:1px solid var(--ink)!important;box-shadow:none}
+html[data-skin=edito][data-design] .tabs a{text-transform:none;letter-spacing:0;font-size:15px;font-weight:500;border-radius:0;padding:8px 2px;margin:0 8px;background:none!important;color:var(--mute)}
+html[data-skin=edito][data-design] .tabs a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--acc)}
+html[data-skin=edito] .tabs a::after{display:none!important}
+html[data-skin=edito] h1,html[data-skin=edito] h2,html[data-skin=edito] .vh h2{font-family:var(--hd)!important;font-weight:600!important;letter-spacing:-.015em!important}
+html[data-skin=edito] .hero h1{font-weight:600!important;letter-spacing:-.02em!important}
+html[data-skin=edito] h3{font-family:var(--bd)}
+html[data-skin=edito] #trace .ch1,html[data-skin=edito] #trace .ch2{filter:none}
+html[data-skin=edito][data-design] .vh{border-left:0;padding-left:0;padding-bottom:18px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+html[data-skin=edito][data-design] .kick{display:inline-block;font-family:var(--hd);font-style:italic;font-weight:600;font-size:17px;letter-spacing:0;text-transform:none;color:var(--acc);background:none;padding:0;border-radius:0}
+html[data-skin=edito][data-design] .kick::before{content:"— ";display:inline;width:auto;height:auto;background:none;box-shadow:none;animation:none;margin:0}
+/* boxes become ruled sections */
+html[data-skin=edito][data-design] .card{background:transparent!important;border:0!important;border-top:1px solid var(--ink)!important;border-radius:0!important;box-shadow:none!important;padding:18px 2px 6px;backdrop-filter:none}
+html[data-skin=edito][data-design] .card:hover{border-top-color:var(--acc)!important;transform:none}
+html[data-skin=edito][data-design] .glance .card{border-top:2px solid var(--ink)!important;padding:14px 0 0}
+html[data-skin=edito][data-design] .snakebox,html[data-skin=edito][data-design] .pobox{background:var(--bg2)!important;border:1px solid var(--line)!important;padding:16px!important}
+html[data-skin=edito] .pframe{border:1px solid var(--ink);border-radius:0;background:transparent;padding:18px}
+html[data-skin=edito] .pf-tag{background:var(--acc);color:#fff;border-radius:0}
+html[data-skin=edito] .pf-bar{border-radius:0}
+html[data-skin=edito] .car-sec{border:1px dashed var(--ink);border-radius:0;background:transparent}
+html[data-skin=edito][data-design] .next-int{border-top:1px dashed var(--ink)!important;background:transparent!important}
+html[data-skin=edito][data-design] .where,html[data-skin=edito] .tl time,html[data-skin=edito] .act time,html[data-skin=edito] .glance dt,html[data-skin=edito] .tx-when{font-family:var(--bd)!important;font-weight:600;font-size:14px;color:var(--acc)!important;letter-spacing:0;text-transform:none}
+html[data-skin=edito][data-design] .badge,html[data-skin=edito] .st-pill{background:transparent;color:var(--acc);border:1px solid var(--acc);border-radius:999px;font-family:var(--bd);font-weight:600}
+html[data-skin=edito][data-design] .btn{border-radius:999px;background:var(--ink);border-color:var(--ink);color:#fff}
+html[data-skin=edito][data-design] .btn.o,html[data-skin=edito][data-design] .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+html[data-skin=edito][data-design] .btn:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+html[data-skin=edito][data-design] .subs button,html[data-skin=edito][data-design] .places button,html[data-skin=edito][data-design] .mini{border-radius:999px}
+html[data-skin=edito][data-design] .subs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+html[data-skin=edito][data-design] .portrait{border:0;border-radius:0;background:var(--bg2);box-shadow:none!important}
+html[data-skin=edito] .ppp-h,html[data-skin=edito] .car-h,html[data-skin=edito] .skc header b{font-family:var(--hd);font-weight:600;letter-spacing:-.01em}
+html[data-skin=edito] .ppp-h{font-size:24px}
+html[data-skin=edito] .photo,html[data-skin=edito] .gal figure{border-radius:0!important;border:0!important;background:var(--bg2)!important}
+html[data-skin=edito][data-design] .logo{border-radius:0}
+html[data-skin=edito] .docs{border-radius:0;border-style:dashed}
+html[data-skin=edito] #mapLand path,html[data-skin=edito] .worldmap .land{fill:#e4e0d6!important;stroke:var(--bg)!important}
+html[data-skin=edito] .tx-dot{background:var(--ink);box-shadow:0 0 0 6px var(--bg)}
+html[data-skin=edito] .tx-step.now .tx-dot{background:var(--acc);color:#fff}
+html[data-skin=edito] .tx-dot.alt{background:var(--bg);color:var(--ink);border-color:var(--ink)}
+html[data-skin=edito] .tlx::before{background:var(--ink)!important;height:1px}
+html[data-skin=edito] .tx-gap{border:1px dashed var(--ink);border-radius:0;background:transparent}
+html[data-skin=edito] .tx-gaptag{border-radius:0;border-color:var(--ink);background:var(--bg)}
+html[data-skin=edito] .rm-av,html[data-skin=edito] .mp-ic{border-radius:0;background:var(--bg2);color:var(--ink)!important}
+html[data-skin=edito] .chat .me{background:var(--ink)}
+html[data-skin=edito] .chat .them{background:var(--bg2)}
+html[data-skin=edito] .skc li{border-radius:999px;background:transparent}
+html[data-skin=edito] .skc header svg{background:transparent!important;border-radius:0}
+html[data-skin=edito] footer{border-top:1px solid var(--ink);background:transparent}
+@media(max-width:900px){html[data-skin=edito] .tlx::before{width:1px}}
+
+/* ===== Editorial layout + Signal & risk theme (slate, cyan = signal, amber = risk) ===== */
+html[data-skin=edito][data-tone=sigma]{color-scheme:dark;--hd:'Sora',system-ui,sans-serif;--bg:#232d3c;--bg2:#2b3647;--card:transparent;--ink:#f1f4f8;--mute:#b6c1cf;--acc:#72d4ef;--acc2:#f4bf6c;--gold:#f4bf6c;--ch2:#f4bf6c;--on:#0b1a24;--line:rgba(241,244,248,.14)}
+html[data-skin=edito][data-tone=sigma] h1,html[data-skin=edito][data-tone=sigma] h2,html[data-skin=edito][data-tone=sigma] .vh h2,html[data-skin=edito][data-tone=sigma] .ppp-h,html[data-skin=edito][data-tone=sigma] .car-h,html[data-skin=edito][data-tone=sigma] .skc header b{font-family:var(--hd)!important;letter-spacing:-.025em!important}
+html[data-skin=edito][data-tone=sigma] .hero{position:relative}
+html[data-skin=edito][data-tone=sigma] .hero::before{content:"";position:absolute;right:-4%;top:8%;width:62%;height:70%;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20300%22%3E%3Cpath%20d%3D%22M0%20250%20C120%20250%20170%20245%20220%20200%20S280%2040%20300%2040%20S340%20150%20380%20200%20S480%20250%20600%20250%22%20fill%3D%22none%22%20stroke%3D%22%23f0b45a%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%2040%20V250%22%20stroke%3D%22%23f0b45a%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%206%22/%3E%3Cpath%20d%3D%22M0%20150%20C40%2090%2080%2090%20120%20150%20S200%20210%20240%20150%20S320%2090%20360%20150%20S440%20210%20480%20150%20S560%2090%20600%20150%22%20fill%3D%22none%22%20stroke%3D%22%235cc8e8%22%20stroke-width%3D%222%22/%3E%3C/svg%3E") center/contain no-repeat;opacity:.16;pointer-events:none;z-index:0}
+html[data-skin=edito][data-tone=sigma] .hero>*{position:relative;z-index:1}
+html[data-skin=edito][data-tone=sigma][data-design] .kick{font-family:var(--hd);font-style:normal;font-weight:500;font-size:15px;color:var(--acc)}
+html[data-skin=edito][data-tone=sigma][data-design] .where,html[data-skin=edito][data-tone=sigma] .tl time,html[data-skin=edito][data-tone=sigma] .act time,html[data-skin=edito][data-tone=sigma] .glance dt,html[data-skin=edito][data-tone=sigma] .tx-when{color:var(--acc2)!important}
+html[data-skin=edito][data-tone=sigma][data-design] .btn{background:var(--acc);border-color:var(--acc);color:var(--on)}
+html[data-skin=edito][data-tone=sigma][data-design] .btn.o,html[data-skin=edito][data-tone=sigma][data-design] .btn.ghost{background:transparent;color:var(--ink);border-color:color-mix(in srgb,var(--ink) 55%,transparent)}
+html[data-skin=edito][data-tone=sigma][data-design] .btn:hover{background:var(--acc2);border-color:var(--acc2);color:#1b1404}
+html[data-skin=edito][data-tone=sigma][data-design] .subs button[aria-selected=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
+html[data-skin=edito][data-tone=sigma][data-design] .card:hover{border-top-color:var(--acc)!important}
+html[data-skin=edito][data-tone=sigma] .tabs a[aria-current=page]{box-shadow:inset 0 -2px 0 var(--acc)!important}
+html[data-skin=edito][data-tone=sigma] .tx-dot{background:var(--acc);color:var(--on);box-shadow:0 0 0 6px var(--bg)}
+html[data-skin=edito][data-tone=sigma] .tx-step.now .tx-dot{background:var(--acc2);color:#1b1404}
+html[data-skin=edito][data-tone=sigma] .tx-dot.alt{background:var(--bg);color:var(--acc);border-color:var(--acc)}
+html[data-skin=edito][data-tone=sigma] .chat .me{background:var(--acc);color:var(--on)}
+html[data-skin=edito][data-tone=sigma] .pf-tag{background:var(--acc2);color:#1b1404}
+html[data-skin=edito][data-tone=sigma] #mapLand path,html[data-skin=edito][data-tone=sigma] .worldmap .land{fill:#3c4a5e!important;stroke:var(--bg)!important}
+html[data-skin=edito][data-tone=sigma] .worldmap>svg{background:#26313f!important}
+html[data-skin=edito][data-tone=sigma] footer{background:#1d2633}
+.cn-flow{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1.5fr) 34px minmax(0,1fr) 34px minmax(0,1fr);align-items:stretch}
+.cn-step{display:flex;flex-direction:column;border:1px dashed color-mix(in srgb,var(--acc) 55%,transparent);border-radius:14px;overflow:hidden;background:color-mix(in srgb,var(--bg2) 70%,transparent)}
+.cn-img{height:74px;display:flex;align-items:center;justify-content:center;gap:8px;background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--ink) 4%,transparent) 0 8px,transparent 8px 16px),color-mix(in srgb,var(--acc) 6%,var(--bg));color:var(--mute);font-size:13px;border-bottom:1px dashed color-mix(in srgb,var(--acc) 40%,transparent)}
+.cn-img img{max-height:56px;max-width:80%;object-fit:contain}
+.cn-body{padding:14px 16px 16px}.cn-body h3{font-size:18px;margin:6px 0 2px}.cn-body p{font-size:14.5px;margin:8px 0 0}
+.cn-arrow{display:flex;align-items:center;justify-content:center}
+.cn-arrow::before{content:"";width:22px;height:22px;background:var(--acc);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 12h14M13 6l6 6-6 6' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 12h14M13 6l6 6-6 6' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.cn-offers{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px;font-size:13.5px}.cn-offers b{margin-right:4px}
+@media(max-width:900px){.cn-flow{grid-template-columns:1fr}.cn-arrow{height:34px}.cn-arrow::before{transform:rotate(90deg)}}
+html[data-skin][data-design] .card.key-exp,.card.key-exp{border:2px solid var(--acc)!important;border-radius:16px!important;padding:24px!important;background:color-mix(in srgb,var(--acc) 5%,transparent)!important}
+.key-exp h3{font-size:24px!important}
+.side-jobs{padding:12px 0 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--mute)}
+.side-jobs .sj-h{margin:0 0 4px;font-weight:600;color:var(--ink)}.side-jobs .sj-h>span{font-weight:400;color:var(--mute);margin-left:6px;font-size:13.5px}
+.side-jobs ul{margin:0;padding-left:18px}.side-jobs b{color:var(--ink);font-weight:600}
+.ue-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}.ue-list li{padding:4px 10px;border:1px solid var(--line);border-radius:999px;font-size:13.5px}
+.cn-img{height:86px;flex-direction:column;gap:2px;color:var(--acc)}
+.cn-img svg{width:min(240px,86%);height:52px}.cn-img .c2{stroke:var(--gold,var(--acc2))}
+.cn-img .cn-cap{font-size:12px;color:var(--mute);font-weight:600;letter-spacing:.02em}
+.cn-img{background:#fff!important;color:#1d2b45}
+.cn-img .c2{stroke:#c8402a}
+html[data-tone=sigma] .cn-img{color:#1f6f8b}html[data-tone=sigma] .cn-img .c2{stroke:#d68a16}
+.cn-img .cn-cap{color:#59616e}
+.cn-split{position:relative;display:grid;grid-template-rows:1fr 1fr;padding:0;overflow:hidden}
+.cn-half{display:flex;flex-direction:column;min-height:0}
+.cn-top{clip-path:polygon(0 0,100% 0,100% calc(100% - 44px),0 100%);padding-bottom:44px}
+.cn-bot{clip-path:polygon(0 44px,100% 0,100% 100%,0 100%);margin-top:-44px;padding-top:44px;background:color-mix(in srgb,var(--acc) 7%,var(--bg2));justify-content:flex-end}
+.cn-bot .cn-img{border-bottom:0;border-top:1px dashed color-mix(in srgb,var(--acc) 40%,transparent)}
+.cn-split::after{content:"";position:absolute;left:0;right:0;top:calc(50% - 44px);height:44px;background:linear-gradient(to bottom right,transparent calc(50% - 1.2px),var(--acc) calc(50% - 1.2px) calc(50% + 1.2px),transparent calc(50% + 1.2px));pointer-events:none}
+.cn-or{position:absolute;left:50%;top:calc(50% - 22px);transform:translate(-50%,-50%);z-index:2;padding:3px 12px;border-radius:999px;background:var(--acc);color:var(--on);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.cn-flow{grid-template-columns:minmax(0,1.3fr) 34px minmax(0,1fr) 34px minmax(0,1.15fr)}
+@media(max-width:900px){.cn-flow{grid-template-columns:1fr}}
+
+/* ===== Shapes inspired by a one-row header and rounded hero panel ===== */
+html[data-skin=edito] header.site-hd{position:sticky;top:0;z-index:50}
+.hd-row{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)!important;font-weight:700;font-size:17px;white-space:nowrap}
+.brand .mono{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--ink);color:var(--bg);font-family:var(--hd);font-size:14px;font-weight:700;letter-spacing:.02em}
+html[data-tone=sigma] .brand .mono{background:linear-gradient(135deg,var(--acc),var(--acc2));color:var(--on)}
+html[data-skin=edito][data-design] header .tabs{display:flex;gap:4px;border:0!important;padding:0;margin:0;overflow-x:auto;scrollbar-width:none}
+html[data-skin=edito][data-design] header .tabs a{display:inline-flex;align-items:center;gap:7px;padding:8px 14px!important;margin:0!important;border-radius:999px!important;font-size:14.5px;font-weight:500;color:var(--mute);box-shadow:none!important;white-space:nowrap}
+html[data-skin=edito][data-design] header .tabs a .ic{width:17px;height:17px;display:none}
+html[data-skin=edito][data-design] header .tabs a:hover{color:var(--ink);background:color-mix(in srgb,var(--ink) 6%,transparent)!important}
+html[data-skin=edito][data-design] header .tabs a[aria-current=page]{background:var(--acc)!important;color:var(--on)!important;box-shadow:0 6px 18px -6px color-mix(in srgb,var(--acc) 70%,transparent)!important}
+@media(max-width:1060px){html[data-skin=edito][data-design] header .tabs a{padding:9px!important}html[data-skin=edito][data-design] header .tabs a span{display:none}html[data-skin=edito][data-design] header .tabs a .ic{display:block;width:20px;height:20px}}
+@media(max-width:560px){.brand .bn{display:none}.hd-row{gap:8px;min-height:58px}html[data-skin=edito][data-design] header .tabs{gap:0}html[data-skin=edito][data-design] header .tabs a{padding:8px!important}}
+/* hero panel */
+.hero-panel{position:relative;padding:44px 48px 34px;border-radius:28px;background:linear-gradient(160deg,color-mix(in srgb,var(--acc) 6%,var(--bg2)),var(--bg2));border:1px solid var(--line);margin-top:6px}
+html[data-skin=edito] .hero{min-height:0!important;padding:0;margin:0}
+.hero-panel .glance{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:28px 0 0;padding-top:20px;border-top:1px solid var(--line)}
+html[data-skin=edito][data-design] .hero-panel .glance .card{border:0!important;border-left:1px solid var(--line)!important;border-radius:0!important;padding:2px 18px!important;background:none!important}
+html[data-skin=edito][data-design] .hero-panel .glance .card:first-child{border-left:0!important;padding-left:0!important}
+@media(max-width:760px){.hero-panel{padding:26px 20px;border-radius:22px}.hero-panel .glance{grid-template-columns:1fr 1fr;row-gap:14px}html[data-skin=edito][data-design] .hero-panel .glance .card:nth-child(3){border-left:0!important;padding-left:0!important}}
+/* photo with offset frame and floating chip */
+.pfw{position:relative;justify-self:end;width:min(300px,100%);margin:10px 18px 24px 0}
+.pfw::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:2px solid var(--gold,var(--acc2));border-radius:24px;z-index:0}
+html[data-skin=edito][data-design] .pfw .portrait{position:relative;z-index:1;border-radius:24px!important;max-width:none;width:100%;aspect-ratio:4/5;margin:0;background:color-mix(in srgb,var(--ink) 6%,var(--bg))!important}
+.next-chip{position:absolute;left:-34px;bottom:26px;z-index:2;display:grid;gap:2px;max-width:250px;padding:11px 15px;border-radius:14px;background:var(--bg);color:var(--ink)!important;text-decoration:none;border:1px solid var(--line);box-shadow:0 14px 30px -14px rgba(0,0,0,.45);font-size:13px;line-height:1.35}
+.next-chip b{font-size:14px}.next-chip span{color:var(--mute)}
+.next-chip:hover{border-color:var(--acc)}
+@media(max-width:760px){.pfw{justify-self:center;margin:18px auto 22px}.next-chip{left:-8px}}
+/* rounded cards and centred section titles */
+html[data-skin=edito][data-design] .card{border:1px solid var(--line)!important;border-radius:18px!important;padding:20px 22px!important;background:color-mix(in srgb,var(--bg2) 55%,transparent)!important}
+html[data-skin=edito][data-design] .card:hover{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))!important}
+html[data-skin=edito][data-design] .tl .card{padding:18px 20px!important}
+html[data-skin=edito][data-design] .vh{text-align:center;border-bottom:0;margin-left:auto;margin-right:auto;max-width:760px}
+html[data-skin=edito][data-design] .vh p{margin-left:auto;margin-right:auto}
+html[data-skin=edito] .pframe,html[data-skin=edito] .car-sec{border-radius:22px}
+html[data-skin=edito][data-design] .snakebox,html[data-skin=edito][data-design] .pobox{border-radius:16px!important}
+html[data-skin=edito] .photo,html[data-skin=edito] .gal figure{border-radius:14px!important}
+html[data-skin=edito] .brand .mono{color:var(--bg)!important;-webkit-text-fill-color:currentColor}
+html[data-skin=edito][data-tone=sigma] .brand .mono{color:var(--on)!important}
+html[data-skin=edito] .brand .bn{font-family:var(--bd);font-weight:700;color:var(--ink)!important}
+html[data-skin=edito] header.site-hd{border-bottom:1px solid var(--line)!important}
+html[data-skin=edito] header .tabs a::after,html[data-skin=edito] header .tabs a::before{display:none!important}
+html[data-skin=edito][data-tone=sigma] .hero::before{display:none}
+.cn-offers{flex-direction:column;align-items:stretch}
+.cn-offers .offer{display:block;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)!important;text-decoration:none;font-size:13.5px;font-weight:600;line-height:1.35}
+.cn-offers .offer span{display:block;font-weight:500;color:var(--acc2);font-size:12.5px;margin-bottom:2px}
+.cn-offers .offer::after{content:" ↗";color:var(--acc)}
+.cn-offers .offer:hover{border-color:var(--acc)}
+.cn-offers .todo{align-self:flex-start}
+.team-box{display:grid;grid-template-columns:48px 1fr;gap:14px;margin:6px 0 16px;padding:14px 16px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.tb-ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 12%,var(--bg));color:var(--acc)}
+.tb-ic .ic{width:28px;height:28px}
+.tb-h{margin:0 0 6px;font-weight:700;font-size:15px}
+.tb-facts{margin:0 0 8px;padding-left:18px;font-size:14px;line-height:1.5;color:var(--mute)}
+.tb-link{display:inline-flex;align-items:center;gap:6px;margin-top:4px;padding:9px 14px;border-radius:10px;background:#fff;color:#111!important;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 4px 14px -8px rgba(0,0,0,.6)}
+.tb-link:hover{background:#f0f0f0}
+@media(max-width:560px){.team-box{grid-template-columns:1fr}}
+.sup-line{display:flex;align-items:center;gap:8px;margin:2px 0 10px;font-size:15px}.sup-line .ic{width:18px;height:18px;color:var(--acc)}
+</style>
+
 <div id="viewer" class="dlg" role="dialog" aria-modal="true" aria-label="Document viewer"><div class="box">
   <div class="bar"><b id="vname"></b><span style="display:flex;gap:8px"><a class="mini" id="vopen" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center;color:var(--ink)">Open in new tab</a><button class="mini" id="vclose">Close</button></span></div>
   <div id="vbody" style="flex:1;display:flex;min-height:0"></div>
@@ -1104,7 +1775,7 @@ const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAl
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const root = document.documentElement;
 /* Photos shipped with the site (from the previous portfolio) */
-const BAKED = {music:'img/act-music.jpg', surf:'img/ill-surf.jpg', tennis:'img/ill-tennis.jpg', clip:'img/ill-cinema.jpg'};
+const BAKED = {music:'img/act-music.jpg', surf:'img/biarritz.jpg', tennis:'img/act-tennis.jpg', clip:'img/act-cinema.jpg', birmingham:'img/bham-lab-bench.jpg', japan:'img/jp-shinjuku-wide.jpg', rocket:'img/rocket-avionics.jpg', barcelona:'img/mob-bcn-turin.jpg'};
 
 /* ---------- Starfield ---------- */
 const PAL = {
@@ -1158,9 +1829,23 @@ function setDesign(d){
 }
 let saved = 'ops';
 setDesign(saved); frame();
-function setPal(pl){ if (pl === 'teal') delete root.dataset.pal; else root.dataset.pal = pl; $$('#switch button').forEach(b => b.setAttribute('aria-pressed', b.dataset.p === pl)); dispatchEvent(new Event('palchange')); }
+function setPal(pl){ if (pl === 'teal') delete root.dataset.pal; else root.dataset.pal = pl; dispatchEvent(new Event('palchange')); }
 setPal('ivory');
-$$('#switch button').forEach(b => b.addEventListener('click', () => { setPal(b.dataset.p); playFx(); }));
+function setSkin(k, t){ t = t || ''; if (k) root.dataset.skin = k; else delete root.dataset.skin; if (t) root.dataset.tone = t; else delete root.dataset.tone;
+  $$('#switch button[data-k]').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k && (b.dataset.t || '') === t)); try { localStorage.setItem('rt-skin2', k + '|' + t); } catch(e){} dispatchEvent(new Event('palchange')); }
+let skin0 = ['edito', '']; try { const v = localStorage.getItem('rt-skin2'); if (v) skin0 = v.split('|'); } catch(e){}
+skin0 = ['edito', 'sigma'];
+setSkin(skin0[0], skin0[1]);
+$$('#switch button[data-k]').forEach(b => b.addEventListener('click', () => { setSkin(b.dataset.k, b.dataset.t); setPc('none'); }));
+function setPc(p){ if (p === 'none') delete root.dataset.pc; else { if (!$(`#switch button[data-p="${p}"]`)) p = 'nuit'; root.dataset.pc = p; } $$('#switch button[data-p]').forEach(b => b.setAttribute('aria-pressed', b.dataset.p === p)); try { localStorage.setItem('rt-pc', p); } catch(e){} dispatchEvent(new Event('palchange')); }
+setPc('none');
+function setLite(v){ if (v) root.dataset.lite = '1'; else delete root.dataset.lite; $$('#switch button[data-lite]').forEach(b => b.setAttribute('aria-pressed', (b.dataset.lite === '1') === !!v)); try { localStorage.setItem('rt-lite', v ? '1' : '0'); } catch(e){} dispatchEvent(new Event('palchange')); }
+setLite(false);
+function setBgv(v){ if (v) root.dataset.bgv = v; else delete root.dataset.bgv; $$('#switch button[data-bgv]').forEach(b => b.setAttribute('aria-pressed', b.dataset.bgv === v)); try { localStorage.setItem('rt-bgv', v || ''); } catch(e){} dispatchEvent(new Event('palchange')); }
+$$('#switch button[data-lite]').forEach(b => b.addEventListener('click', () => { setLite(b.dataset.lite === '1'); setBgv(''); }));
+$$('#switch button[data-bgv]').forEach(b => b.addEventListener('click', () => { setLite(b.dataset.bgv === 'ivoire'); setBgv(b.dataset.bgv); }));
+setBgv('black');
+$$('#switch button[data-p]').forEach(b => b.addEventListener('click', () => setPc(b.dataset.p)));
 
 
 /* ---------- Neo-Tokyo skyline ---------- */
@@ -1463,7 +2148,6 @@ var playWaves;
   async function run(){
     if (busy) return; busy = true;
     const src = +$('#poSrc').value, meth = +$('#poMeth').value;
-    $('#poCode').textContent = `S    = ${SRC[src]};\ncirc = ${CIRC[circ]};\nsimuler(${src}, ${circ}, ${meth}, false, "resultats.txt");   // ${METH[meth]}, dt = 0.1 ns`;
     $('#poCap').innerHTML = CAP[circ];
     $$('.po-schw').forEach(d => d.hidden = +d.dataset.c !== circ);
     try {
@@ -1611,9 +2295,9 @@ const SKG = [
   ['Electronics & control','<path d="M2 12h4l2-6 4 12 3-9 2 3h5"/>',[['Dynamic systems & control','3EA courses'],['Signal processing & filtering','DUT, ENSEEIHT'],['Embedded systems','Rocket motor control'],['Instrumentation & measurement','DUT, Birmingham lab']]],
   ['Mathematics & data','<path d="M3 20h18M5 20c2-9 4-14 7-14s5 5 7 14"/>',[['Probability & statistics','Dual-discipline programme'],['Numerical optimisation','ENSEEIHT'],['Experimental data analysis','Birmingham internship']]],
   ['Code & tools','<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13 5l-2 14"/>',[['Python','Lab automation, Birmingham'],['C / C++','Embedded code, rocket project'],['MATLAB','Modelling & control']]],
-  ['People & languages','<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M15 14c3 0 6 2 6 6"/>',[['English · B2–C1','Reports & talks in Birmingham'],['Japanese · basic','Japan, 2026'],['Teamwork & leadership','Rocket team, studio band'],['Customer service','Restaurant jobs']]]
+  ['People & languages','<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M15 14c3 0 6 2 6 6"/>',[['English · B1–B2','Reports & talks in Birmingham'],['Japanese · A1','Japan, 2026'],['Teamwork & leadership','Rocket team, studio work with a sound engineer'],['Customer service','Restaurant jobs']]]
 ];
-$('#skg').innerHTML = SKG.map(([t,ic,items]) => `<div class="card rv skc"><header><svg viewBox="0 0 24 24">${ic}</svg><b>${t}</b></header><ul>${items.map(([n,u]) => `<li><b>${n}</b><span>${u}</span></li>`).join('')}</ul></div>`).join('');
+$('#skg').innerHTML = SKG.map(([t,ic,items]) => `<div class="card rv skc"><header><svg viewBox="0 0 24 24">${ic}</svg><b>${t}</b></header><ul>${items.map(([n,u]) => `<li><b>${n}</b></li>`).join('')}</ul></div>`).join('');
 $$('#skg .rv').forEach(e => io.observe(e));
 
 /* ---------- Gallery ---------- */
@@ -1621,6 +2305,9 @@ $$('#skg .rv').forEach(e => io.observe(e));
   $('#gprev').addEventListener('click', () => g.scrollBy({left:-step(), behavior:'smooth'}));
   $('#gnext').addEventListener('click', () => g.scrollBy({left:step(), behavior:'smooth'}));
   g.addEventListener('keydown', e => { if (e.key === 'ArrowRight') g.scrollBy({left:step(), behavior:'smooth'}); if (e.key === 'ArrowLeft') g.scrollBy({left:-step(), behavior:'smooth'}); }); }
+
+/* ---------- Photo albums ---------- */
+$$('[data-gal]').forEach(b => b.addEventListener('click', () => { const g = document.getElementById(b.dataset.gal); g.scrollBy({left:+b.dataset.d * ((g.querySelector('figure')?.offsetWidth || 300) + 14), behavior: reduce ? 'auto' : 'smooth'}); }));
 
 /* ---------- World map: zoom on countries ---------- */
 {
@@ -1693,13 +2380,14 @@ $('#copy').addEventListener('click', async e => {
 
 /* ---------- Photos ---------- */
 let photos = {}, canEdit = false, db = null, assets = null;
+const RTLOGO = '<svg style="position:absolute;inset:0;width:100%;height:100%" viewBox="0 0 200 250" role="img" aria-label="RT monogram"><rect x="14" y="14" width="172" height="222" rx="10" fill="none" stroke="var(--acc)" stroke-opacity=".18" stroke-width="1.5"/><defs><linearGradient id="rtgP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--acc)"/><stop offset="1" style="stop-color:color-mix(in srgb,var(--acc) 62%,#000)"/></linearGradient></defs><rect x="30" y="55" width="140" height="140" rx="28" fill="url(#rtgP)"/><text x="100" y="128" text-anchor="middle" dominant-baseline="central" font-family="Outfit,system-ui,sans-serif" font-weight="700" font-size="66" letter-spacing="-1.5" style="fill:var(--on)">RT</text></svg>';
 const ICON = '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M21 17l-5-5-8 8"/></svg>';
 function renderPhotos(){
   $$('.photo').forEach(f => {
     const k = f.dataset.key, src = photos[k] ? '/_blob/' + encodeURIComponent(photos[k]) : BAKED[k];
     f.innerHTML = '';
     if (src){ const img = document.createElement('img'); img.src = src; img.alt = f.dataset.label; img.loading = 'lazy'; f.append(img); }
-    else if (canEdit || k === 'portrait'){ f.innerHTML = `<div class="ph-empty">${ICON}<span></span></div>`; f.querySelector('span').textContent = k === 'portrait' && !canEdit ? 'RT' : 'Photo: ' + f.dataset.label; }
+    else if (canEdit || k === 'portrait'){ f.innerHTML = `<div class="ph-empty">${ICON}<span></span></div>`; f.querySelector('span').textContent = 'Photo: ' + f.dataset.label; if (k === 'portrait') f.innerHTML = RTLOGO; }
     else f.style.display = 'none';
     if (src || canEdit) f.style.display = '';
     if (canEdit){ const b = document.createElement('button'); b.className = 'mini up ph-btn'; b.textContent = src ? 'Change photo' : 'Add photo'; b.addEventListener('click', () => { upPhoto = k; $('#photoIn').click(); }); f.append(b); }
@@ -1718,9 +2406,9 @@ $('#photoIn').addEventListener('change', async e => {
 renderPhotos();
 
 /* ---------- Documents ---------- */
-const CATS = {cv:'CV (EN & FR)', course:'Projects & productions', inter:'Mobility & presentation in Japanese', civic:'Civic engagement', sport:'Sport & music', career:'Role-model interview reports', exp:'Internship reports & certificates', pitch:'Elevator pitch video', oral:'PPP oral slides'};
+const CATS = {cv:'CV (EN & FR)', course:'Projects & productions', inter:'International mobility', civic:'Civic engagement', sport:'Sport & music', career:'Role-model interview reports', exp:'Internship reports & certificates', pitch:'Elevator pitch video', oral:'PPP oral slides'};
 const isVid = c => c === 'pitch';
-const STATIC = [];
+const STATIC = [{cat:'exp', name:'Internship report · Automation of a phase noise cancellation system (University of Birmingham, 2024)', url:'docs/Rapport_stage_Birmingham_2024.pdf', size:6026120}];
 let docs = [], loaded = false, failed = false, upCat = 'cv';
 const fmt = n => n > 1048576 ? (n/1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n/1024)) + ' KB';
 function render(){
